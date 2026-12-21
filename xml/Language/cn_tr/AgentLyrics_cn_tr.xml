@@ -392,7 +392,7 @@ type 8 : 동료가 직웠을 때 슬퍼하는 직원들-->
       </action>
 
       <action type="kill">
-        <desc>我不説過了嘛，我不會交出它。</desc>
+        <desc>我不說過了嘛，我不會交出它。</desc>
         <desc>沾上血的鞋變得更漂亮了。</desc>
         <desc>這麼快就睡著了？</desc>
       </action>
