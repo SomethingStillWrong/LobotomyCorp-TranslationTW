@@ -3,76 +3,78 @@
 
   <text id="boss_seed">光之種萌發</text>
 
-  <text id="boss_recive_mission_up_txt">偵測到因Sephirah崩潰產生的逆卡巴拉具象化</text>
-  <text id="boss_recive_mission_down_txt">需要對Sephirah的核心進行抑制</text>
+  <text id="boss_recive_mission_up_txt">逆卡巴拉因Sephirah崩潰而顯現</text>
+  <text id="boss_recive_mission_down_txt">需要進行Sephirah核心抑制</text>
 
-  <text id="boss_tutorial_0">若未完成該Sephirah的所有任務與劇情，此處的「抑制核心」按鈕將不會顯示。</text>
-  <text id="boss_tutorial_1">若取得核心抑制任務但未滿足條件時，此處會顯示「條件未滿足」按鈕。滿足下述條件後，即可開啟抑制按鈕。</text>
-  <text id="boss_tutorial_2">滿足所有條件後，左上角的「條件未滿足」會轉變為可按下的抑制按鈕。</text>
-  <text id="boss_tutorial_3">按下抑制按鈕後，將無法指派對應部門內的員工，同時會顯示核心抑制的完成條件及負面效果。</text>
-  <text id="boss_tutorial_4">原先的「開始管理」按鈕將會變為「抑制核心」。</text>
+  <!--Tutorial Texts-->
+  <text id="boss_tutorial_0">若未完成該Sephirah的所有任務與劇情，此處將不會顯示按鈕。</text>
+  <text id="boss_tutorial_1">已接取核心抑制任務但未滿足條件時，此處會顯示「條件未滿足」按鈕。滿足下述條件後，即可啟用核心抑制按鈕。</text>
+  <text id="boss_tutorial_2">滿足所有條件後，左上角的「條件未滿足」按鈕將會變為可按下的核心抑制按鈕。</text>
+  <text id="boss_tutorial_3">按下核心抑制按鈕後，對應部門內的員工將會被取消部署。同時介面也會顯示核心抑制的完成條件與負面效果。</text>
+  <text id="boss_tutorial_4">按下核心抑制按鈕後，原先「開始管理」按鈕的文字將會變為「抑制核心」，按下即可開始核心抑制。</text>
 
   <text id="boss_common_clear">完全同步</text>
-  <text id="boss_common_qliphoth">該部門不再受一般逆卡巴拉熔毀影響</text>
+  <text id="boss_common_qliphoth">該部門不再受一般逆卡巴拉熔毀的影響</text>
   
   <!--Malkut-->
-  <text id="boss_malkut_clear">逆卡巴拉熔毀達到6級+滿足今日能源配額指標</text>
-  <text id="boss_malkut_condition">偵測到工作指令系統出現異常</text>
+  <text id="boss_malkut_clear">逆卡巴拉熔毀等級達到6級+滿足今日能源配額</text>
+  <text id="boss_malkut_condition">偵測到工作命令系統異常</text>
 
-  <text id="boss_malkut_reward_0">每日結束管理時，增加所獲得的LOB點數</text>
-  <text id="boss_malkut_reward_1">提升員工的移動速度</text>
+  <text id="boss_malkut_reward_0">增加每日結束管理後所獲得的LOB點數</text>
+  <text id="boss_malkut_reward_1">提升所有員工的基礎移動速度</text>
 
-  <text id="boss_malkut_default_0">這就是所謂的「失控狀況」啊，主管。</text>
-  <text id="boss_malkut_default_1">全都亂七八糟、一塌糊塗、手忙腳亂……哈哈哈……</text>
-  <text id="boss_malkut_default_2">真是難以預測，對吧？</text>
+  <text id="boss_malkut_default_0">這就是失控的局面啊，主管。</text>
+  <text id="boss_malkut_default_1">一切都亂了套，一團糟，手忙腳亂……哈哈哈。</text>
+  <text id="boss_malkut_default_2">真是無法預料，對吧？</text>
 
-  <text id="boss_malkut_overload1_0">我明明可以做到的。</text>
-  <text id="boss_malkut_overload1_1">我只是想幫上忙而已。</text>
+  <text id="boss_malkut_overload1_0">我明明能做到的。</text>
+  <text id="boss_malkut_overload1_1">我只是想幫忙而已。</text>
 
-  <text id="boss_malkut_overload2_0">我早就知道，那項實驗不在我的管轄範圍內，所以反而更焦躁。</text>
-  <text id="boss_malkut_overload2_1">請你好好體會這份可怕的無力感。</text>
+  <text id="boss_malkut_overload2_0">我知道那項實驗不在我的管轄範圍內，所以才顯得焦躁。</text>
+  <text id="boss_malkut_overload2_1">讓你好好體會，這份可怕的無力感。</text>
 
-  <text id="boss_malkut_overload3_0">主管，請看著吧，我會試著控制這個情況的。</text>
-  <text id="boss_malkut_overload3_1">我還有很多事要做，你看這本筆記本，都已經破舊成這樣了……</text>
+  <text id="boss_malkut_overload3_0">主管，請看著我。我來試著控制住這局面。</text>
+  <text id="boss_malkut_overload3_1">我有很多事要做，你看這筆記本，都破舊成這樣了……</text>
 
-  <text id="boss_malkut_overload4_0">你聽不見那個聲音嗎？就是那蠢蠢欲動的聲音，像是在掙扎著說不能就這樣沉睡下去。</text>
-  <text id="boss_malkut_overload4_1">現在可以誇我了嗎？可以讓我更有成就感了嗎？</text>
-  <text id="boss_malkut_overload5_0">回頭看看我，其實並沒有那麼難。</text>
-  <text id="boss_malkut_overload5_1">原來俯視別人是這麼有趣的事啊，主管……</text>
+  <text id="boss_malkut_overload4_0">你沒聽見嗎？那蠕動的聲音，彷彿不願就此沉睡的掙扎聲。</text>
+  <text id="boss_malkut_overload4_1">現在可以誇我了嗎？好讓我更有成就感一點。</text>
 
-  <text id="boss_malkut_finish_0">啊，我本來就做不到啊……</text>
+  <text id="boss_malkut_overload5_0">回頭看看我，其實也沒那麼難，對吧？</text>
+  <text id="boss_malkut_overload5_1">俯視別人，原來是這麼令人愉悅的事啊，主管……</text>
 
-  <text id="boss_malkut_story_finish">屹立不摇的意志</text>
+  <text id="boss_malkut_finish_0">啊，原來我一直都做不到啊……</text>
+
+  <text id="boss_malkut_story_finish">意志：能夠站立</text>
 
 
   <!--Yesod-->
-  <text id="boss_yesod_clear">逆卡巴拉熔毀等級達到6級+滿足今日能源配額指標</text>
-  <text id="boss_yesod_condition">偵測到情報確認程式出現異常</text>
+  <text id="boss_yesod_clear">逆卡巴拉熔毀等級達到6級+滿足今日能源配額</text>
+  <text id="boss_yesod_condition">偵測到情報確認異常</text>
 
-  <text id="boss_yesod_reward_0">完成對異想體的工作時，對應的獨立PE-Box產量提高25%</text>
+  <text id="boss_yesod_reward_0">工作時收集的異想體獨立PE-Box提高25%</text>
 
-  <text id="boss_yesod_default_0">我究竟一直在看些什麼？</text>
-  <text id="boss_yesod_default_1">不見前方的黑暗，無法言說的孤獨。</text>
-  <text id="boss_yesod_default_2">我們連任何事物，都無法真正看清。</text>
+  <text id="boss_yesod_default_0">我一直在看的，究竟是什麼？</text>
+  <text id="boss_yesod_default_1">不見前方的黑暗，孤獨得難以言喻。</text>
+  <text id="boss_yesod_default_2">任何事物，都無法好好看清。</text>
 
   <text id="boss_yesod_overload1_0">我們究竟做錯了什麼？</text>
-  <text id="boss_yesod_overload1_1">難道我們連絕望的價值都沒有嗎？</text>
+  <text id="boss_yesod_overload1_1">難道我們連絕望都不配嗎？</text>
 
-  <text id="boss_yesod_overload2_0">老實說，我不想再看見更多的死亡了。</text>
-  <text id="boss_yesod_overload2_1">我們誕生了不該存在於這世上的怪物。這份罪孽絕不可饒恕。</text>
+  <text id="boss_yesod_overload2_0">其實，我不想再看見任何死亡了。</text>
+  <text id="boss_yesod_overload2_1">創造了不該存在於世上的怪物的我們，絕不可能獲得原諒。</text>
 
-  <text id="boss_yesod_overload3_0">你可知道，你草草略過的每一行情報，背後都是靠某些人的犧牲換來的？</text>
-  <text id="boss_yesod_overload3_1">我負責情報部，一個取得情報後，依照指令將其抹消的部門，真是令人無比自豪。</text>
+  <text id="boss_yesod_overload3_0">你可知道，你草草讀過的每一行情報，全是靠某人的犧牲換來的？</text>
+  <text id="boss_yesod_overload3_1">我負責情報部——一個取得情報後，依照命令將其抹消的部門。真令人驕傲。</text>
 
-  <text id="boss_yesod_overload4_0">連管理須知都記不牢的你，根本沒有資格擔任主管。</text>
-  <text id="boss_yesod_overload4_1">你難道看不見我腐爛流膿的血肉嗎？</text>
+  <text id="boss_yesod_overload4_0">連管理須知都記不住的你，根本沒資格擔任主管。</text>
+  <text id="boss_yesod_overload4_1">你難道沒看見我腐爛流膿的血肉嗎？</text>
 
-  <text id="boss_yesod_overload5_0">原來，從很久以前，我就一直在絕望中。</text>
-  <text id="boss_yesod_overload5_1">我總是裝作若無其事，但實際上，我比誰都難受。我的內心，早已一點一滴地死去。</text>
+  <text id="boss_yesod_overload5_0">原來，我從很久以前就已經在絕望了啊。</text>
+  <text id="boss_yesod_overload5_1">我比誰都裝作沒事，其實比誰都撐不住。我的心早已一點點地死去。</text>
 
-  <text id="boss_yesod_finish_0">原來，不見前方的人，是我……</text>
+  <text id="boss_yesod_finish_0">不見眼前的人，原來是我啊……</text>
 
-  <text id="boss_yesod_story_finish">明辨是非的理性</text>
+  <text id="boss_yesod_story_finish">理性：能夠分辨</text>
 
 
   <!--Netzach-->
