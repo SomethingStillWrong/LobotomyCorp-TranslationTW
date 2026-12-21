@@ -50,7 +50,7 @@
     <!--level은 관찰 최대 레벨-->
     <collection>
       <codeNo openLevel ="0">T-05-41</codeNo>
-      <name openLevel="1">「全都為您幫」</name>
+      <name openLevel="1">全都為您幫</name>
       <portrait openLevel ="1">Sprites/Unit/creature/Helper</portrait>
       <riskLevel openLevel ="2">HE</riskLevel>
       <openText>覆蓋整片地磚的鮮血、迴盪不休&#13;&#10;的怪叫、驚慌逃竄的人們。</openText>
