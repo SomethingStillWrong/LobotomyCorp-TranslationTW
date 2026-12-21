@@ -148,8 +148,8 @@
     </desc>
 
     <specialTipSize size="6">
-      <specialTip openLevel="1" key="1">若勇氣等級高於3級的員工完成了對$0的工作，此員工將會跳入$0中，以此啟動$0。</specialTip>
-      <specialTip openLevel="2" key="2">若節制等級低於3級的員工完成了對$0的工作，此員工將會跳入$0中，以此啟動$0。</specialTip>
+      <specialTip openLevel="1" key="1">若勇氣等級高於3級的員工完成了對$0的工作，此員工將會跳入其中，以此啟動$0。</specialTip>
+      <specialTip openLevel="2" key="2">若節制等級低於3級的員工完成了對$0的工作，此員工將會跳入其中，以此啟動$0。</specialTip>
       <specialTip openLevel="2" key="3">當工作結果為差時，$0的逆卡巴拉計數器將會立即減少。</specialTip>
       <specialTip openLevel="3" key="4">當$0逆卡巴拉計數器歸零時，進入其收容單元的員工將會直接跳入$0中，以此啟動$0。</specialTip>
       <specialTip openLevel="3" key="5">當$0被啟動時，位於收容單元外的職員報告說聽到了持續不斷的歌唱聲。我們將這現象命名為「吸引」。</specialTip>
