@@ -475,7 +475,7 @@
         <lyric>我們都會被他殺掉！那傢伙會把這裡變成地獄！</lyric>
         <lyric>我們都會像那員工一樣在這裡死於發瘋！！！</lyric>
         <lyric>這裡已經沒救了……所有人最終都會發瘋……</lyric>
-        <lyric>我變得像那個員工{0}一樣，也只是一瞬間的事吧……</lyric>
+        <lyric>我變得像那員工{0}一樣，也只是一瞬間的事吧……</lyric>
       </lyrics>
     </grade>
   </category>
@@ -694,13 +694,13 @@
         <lyric>嗯？什麼？先逃跑吧。</lyric>
       </unit>
       <unit id="6">
-        <lyric>趁他還沒做出蠢事之前，趕快處理掉。</lyric>
+        <lyric>在他還沒做出蠢事之前，趕快處理掉。</lyric>
       </unit>
       <unit id="7">
         <lyric>雖然很想讓你好起來……</lyric>
       </unit>
       <unit id="8">
-        <lyric>振作點！到底是怎麼回事？</lyric>
+        <lyric>振作點！怎麼回事？</lyric>
       </unit>
       <unit id="9">
         <lyric>！</lyric>
