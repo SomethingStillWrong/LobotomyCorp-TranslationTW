@@ -1,7 +1,6 @@
 ## 您好，主管。直面恐懼，創造未來。
 
-[Nexus網站](https://www.nexusmods.com/games/lobotomycorporation/mods/1069)
-****
+[Nexus網站][(https://www.nexusmods.com/games/lobotomycorporation/mods/1069)
 
 # 製作背景與初衷
 目前，遊戲內的繁中存在了諸多[問題](#腦葉公司繁中問題一覽)。（例如：錯字、漏譯缺譯、UNKNOWN）其不僅破壞了遊戲體驗，還誤解了角色設定，以及被埋沒的世界觀設定與伏筆。雖已有社群製作優化補丁，但多是基於自帶簡中進行的二次轉換，導致部分原簡中的錯誤翻譯被保留了下來。基於此現狀，我決定著手修正繁體中文，來解決現存問題。
