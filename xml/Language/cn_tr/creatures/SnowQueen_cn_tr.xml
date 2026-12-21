@@ -103,7 +103,7 @@
     </desc>
 
     <specialTipSize size="5">
-      <specialTip openLevel="3" key="kissProb1">當工作結果為良時，員工將會有中等概率被$0親吻。</specialTip>
+      <specialTip openLevel="3" key="kissProb1">當工作結果為良時，員工將會有中等機率被$0親吻。</specialTip>
       <specialTip openLevel="3" key="kissProb2">當工作結果為差時，員工一定會被$0親吻。</specialTip>
       <specialTip openLevel="2" key="2kiss">被$0親吻第二次的員工將會遺忘一切，並被困於$0的收容單元內。</specialTip>
       <specialTip openLevel="3" key="3kiss">若要避免只會招致死亡的第三次親吻，並拯救被困的員工，就必須指派員工與$0進行對決。</specialTip>
