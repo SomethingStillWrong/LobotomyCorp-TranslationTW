@@ -358,7 +358,7 @@
   <text id="boss_kether_clear_1">倦怠與等待</text>
   <text id="boss_kether_condition_1">完成6級逆卡巴拉熔毀等級+滿足今日能源配額指標</text>
   <text id="boss_kether_clear_2">後悔與贖罪</text>
-  <text id="boss_kether_condition_2">逆卡巴拉熔毀等級達到10級，或鎮壓「殷紅迷霧」</text>
+  <text id="boss_kether_condition_2">逆卡巴拉熔毀等級達到10級+滿足今日能源配額指標，或鎮壓「殷紅迷霧」</text>
   <text id="boss_kether_clear_3">自由與救贖</text>
   <text id="boss_kether_condition_3">逆卡巴拉熔毀等級達到10級+滿足今日能源配額指標，或鎮壓「調律者」</text> 
   <text id="boss_kether_clear_4">光之樹</text>
