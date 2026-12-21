@@ -34,7 +34,7 @@
 
   <text id="Rabbit_Captain_Half_0">半數兔子已回歸草原。</text>
   <text id="Rabbit_Captain_Half_1">居然折損了一半。這裡的怪物果然很難纏。</text>
-  <text id="Rabbit_Captain_Half_2">兔子們都已經做好了折損半數的心理準備～這似乎也就跟探索郊區或淨化廢墟任務差不多的程度。</text>
+  <text id="Rabbit_Captain_Half_2">兔子們都已經做好了折損半數的心理準備～這似乎也就跟探索郊區或淨化遺跡任務差不多的程度。</text>
   <text id="Rabbit_Captain_Half_Geburah">兔子折損了一半。看來還挺行的嘛？</text>
   <text id="Rabbit_Captain_Half_Binah">看來確實不是真正的調律者。不過好像還在運用著奇點？</text>
 
@@ -45,7 +45,7 @@
 
   <text id="Rabbit_Captain_Eliminated_0">兔子全滅。呼，以後好自為之吧。</text>
   <text id="Rabbit_Captain_Eliminated_1">所有兔子已返回草原。任務失敗。</text>
-  <text id="Rabbit_Captain_Eliminated_2">全滅。與其負責這種地方，還不如去郊區或廢墟探索呢。</text>
+  <text id="Rabbit_Captain_Eliminated_2">全滅。與其負責這種地方，還不如去郊區或遺跡探索呢。</text>
   <text id="Rabbit_Captain_Eliminated_Geburah">殷紅迷霧……總有一天，我要親手將妳撕成碎片……</text>
   <text id="Rabbit_Captain_Eliminated_Binah">你叫我們來的時候就料到會這樣了吧？兔子撤退。</text>
 
@@ -84,7 +84,7 @@
   <text id="Rabbit_Unit_Encounter_Creature_HE_0">危險等級：中。</text>
   <text id="Rabbit_Unit_Encounter_Creature_HE_1">跟後巷裡那些東西差不多等級？</text>
   <text id="Rabbit_Unit_Encounter_Creature_HE_2">真是奇特的怪物。</text>
-  <text id="Rabbit_Unit_Encounter_Creature_HE_3">這種怪物在廢墟裡到處都是。</text>
+  <text id="Rabbit_Unit_Encounter_Creature_HE_3">這種怪物在遺跡裡到處都是。</text>
   <text id="Rabbit_Unit_Encounter_Creature_HE_4">看來能稍微熱身了。</text>
 
   <text id="Rabbit_Unit_Encounter_Creature_WAW_0">危險等級：高。</text>
@@ -97,7 +97,7 @@
   <text id="Rabbit_Unit_Encounter_Creature_ALEPH_1">這地方到底是幹什麼的？</text>
   <text id="Rabbit_Unit_Encounter_Creature_ALEPH_2">似乎光靠兔子也解決不了這個。</text>
   <text id="Rabbit_Unit_Encounter_Creature_ALEPH_3">連郊區之外的存在都拿來利用，真是瘋了。</text>
-  <text id="Rabbit_Unit_Encounter_Creature_ALEPH_4">我還以為，這種東西只存在於廢墟深層。</text>
+  <text id="Rabbit_Unit_Encounter_Creature_ALEPH_4">我還以為，這種東西只存在於遺跡深層。</text>
 
   <text id="Rabbit_Unit_Panic_0">精神污染已達最大值，執行自動處決。</text>
   <text id="Rabbit_Unit_Panic_1">正在透過自動處決排除危險因素。</text>
