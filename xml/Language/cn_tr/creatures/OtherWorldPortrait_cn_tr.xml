@@ -67,11 +67,11 @@
 
 
     <specialTipSize size="5">
-      <specialTip openLevel="1" key="1">每日首名對此異想體互動的員工，其形象將會&#13;&#10;被印在畫布上。</specialTip>
-      <specialTip openLevel="2" key="2">原本印在畫布上的員工，其所受傷害將轉被放&#13;&#10;大，且由設施內另一名隨機員工承受。（此效果&#13;&#10;不適用於超過此員工數值上限的的非蒼色致命&#13;&#10;傷害，以及特定類型的傷害）</specialTip>
-      <specialTip openLevel="2" key="3">若承受傷害的員工死亡，傷害將轉由另一名隨&#13;&#10;機員工接替承擔。若已無其他員工可承擔傷害，&#13;&#10;則印在畫布上的員工將會立即死亡。</specialTip>
-      <specialTip openLevel="2" key="4">若畫布上印有新形象，則上一名印在畫布上的&#13;&#10;員工將會立即死亡。</specialTip>
-      <specialTip openLevel="2" key="5">若印在畫布上的員工被肖像以外的東西殺死，&#13;&#10;畫布將恢復至初始狀態。</specialTip>
+      <specialTip openLevel="1" key="1">每日首名對此異想體互動的員工，其形象將會被印在&#13;&#10;畫布上。</specialTip>
+      <specialTip openLevel="2" key="2">原本被印在畫布上的員工，其所受傷害將會被放大，&#13;&#10;且由設施內另一名隨機員工承受。（無法轉移超過此&#13;&#10;員工數值上限的非蒼色致命傷害）</specialTip>
+      <specialTip openLevel="2" key="3">若承受傷害的員工死亡，傷害將轉由另一名隨機員工&#13;&#10;接替承擔。若已無其他員工可承擔傷害，則印在畫布&#13;&#10;上的員工將會立即死亡。</specialTip>
+      <specialTip openLevel="2" key="4">若畫布上印有新形象，則上一名印在畫布上的員工將&#13;&#10;會立即死亡。</specialTip>
+      <specialTip openLevel="2" key="5">若印在畫布上的員工被肖像以外的東西殺死，畫布將&#13;&#10;恢復至初始狀態。</specialTip>
     </specialTipSize>
 
 
