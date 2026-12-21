@@ -72,5 +72,5 @@
   <text id="officer_alive_ability_cur_kether"></text>
   <text id="continous_service_ability_cur_kether">所有能力值+{0}點</text>
 
-  <text id="continous_service_ability_ace">{0}隊長</text>
+  <text id="continous_service_ability_ace">{0} 隊長</text>
 </localize>
