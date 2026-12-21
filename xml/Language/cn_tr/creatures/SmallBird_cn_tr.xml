@@ -82,9 +82,9 @@
 
     <specialTipSize size="4">
       <specialTip openLevel="1" key="NoWorking">當$0的收容單元內沒有員工時，若有員工進入了其他異想體的收容單元，$0的逆卡巴拉計數器將會有中等機率減少。當有員工陷入恐慌時，$0的逆卡巴拉計數器將會立刻減少。</specialTip>
-      <specialTip openLevel="2" key="PanicOut">當$0的逆卡巴拉計數器歸零時，$0將會出逃並多次啄擊員工。無論是否造成一定傷害，$0都將會在一段時間後飛回收容單元。</specialTip>
+      <specialTip openLevel="2" key="PanicOut">當$0的逆卡巴拉計數器歸零時，$0將會出逃並多次啄擊員工。無論$0是否造成了一定傷害，其都將會在一段時間後飛回收容單元。</specialTip>
       <specialTip openLevel="2" key="comebackhome">當某員工的恐慌正好導致$0出逃時，$0將會飛向此員工並幫忙恢復其員工的精神值。在此員工恢復正常後，$0將會飛回收容單元。</specialTip>
-      <specialTip openLevel="2" key="NoAccept">若指派員工去鎮壓$0。當有員工試圖攻擊$0時，$0肚子上的紅色部分將會突然裂開並████████████████。在那之後，此員工被發現已經死亡，鎮壓失敗。</specialTip>
+      <specialTip openLevel="2" key="NoAccept">若指派員工去鎮壓$0，當有員工試圖攻擊$0時，$0肚子上的紅色部分將會突然裂開並████████████████。在那之後，此員工被發現已經死亡，鎮壓失敗。</specialTip>
     </specialTipSize>
 
     <max>
