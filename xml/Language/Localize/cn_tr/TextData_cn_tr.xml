@@ -89,7 +89,7 @@
   <text id="Chokhmah@Name">記錄部</text>
   <text id="Chokhmah@LongDesc">記錄部負責記錄公司所經歷的所有歲月。篇章無窮無盡，而最後一頁卻始終空白。此外，透過他們的記錄與評價，將決定員工的雇傭與晉升。因此，員工們總是戰戰兢兢，深怕被記錄部盯上，因為誰也不知道何時會被以何種方式執行「記錄抹殺」。</text>
   <text id="Story@LogButton">Log</text>
-  <text id="Story@SefiraButton">Sephiroth</text>
+  <text id="Story@SefiraButton">Sephirot</text>
   <text id="Story@StartButtonTitle">管理工作</text>
   <text id="Story@StartButtonText">開始</text>
   <text id="Story@Journal">日誌</text>
@@ -194,7 +194,7 @@
   <text id="Mission@Context">內容:</text>
   <text id="Mission@NoMission">無任務</text>
   <text id="DayEndScene@ReserveTT2">啟動TT2儲存程式</text>
-  <text id="DayEndScene@Sefira">更新Sephiroth協議</text>
+  <text id="DayEndScene@Sefira">更新Sephirot協議</text>
   <text id="DayEndScene@Energy">精煉能源再分解</text>
   <text id="DayEndScene@TT2">賦予TT2組件</text>
   <text id="DayEndScene@Enkephalin">啟動腦啡肽</text>
@@ -213,7 +213,7 @@
   <text id="TitleEndScene@Energy">加速能源對流</text>
   <text id="TitleEndScene@ArchiveOn">啟動記憶儲存庫</text>
   <text id="TitleEndScene@SynchronizeArchive">同步記憶儲存庫</text>
-  <text id="TitleEndScene@Sefira">啟動Sephiroth協議</text>
+  <text id="TitleEndScene@Sefira">啟動Sephirot協議</text>
   <text id="TitleEndScene@TT2">TT2加速</text>
   <text id="TitleEndScene@AI">激活AI模塊</text>
   <text id="TitleEndScene@Enkephalin">重建腦啡肽形態</text>
@@ -221,13 +221,13 @@
   <text id="TitleEndScene@SeedOfLight">重啟光之種劇本</text>
   <text id="ContinueScene@Booting">初始化系統</text>
   <text id="ContinueScene@Archive">同步記憶儲存庫</text>
-  <text id="ContinueScene@Sefira">啟動Sephiroth協議</text>
+  <text id="ContinueScene@Sefira">啟動Sephirot協議</text>
   <text id="ContinueScene@TT2Accele">TT2加速</text>
   <text id="ContinueScene@Qliphoth">削弱逆卡巴拉抑制力</text>
   <text id="ContinueScene@Energy">重啟能源提取及精煉流程</text>
   <text id="ContinueScene@TT2Rebuild">檢查TT2重建</text>
-  <text id="ContinueScene@Sephiroth">Sephiroth重建完成</text>
-  <text id="ContinueScene@Memory">所有Sephiroth的記憶皆已同步</text>
+  <text id="ContinueScene@Sephirot">Sephirot重建完成</text>
+  <text id="ContinueScene@Memory">所有Sephirot的記憶皆已同步</text>
   <text id="MissionUI@Clear">已完成</text>
   <text id="MissionUI@Fail">失敗</text>
   <text id="MissionUI@UITitle">任務</text>

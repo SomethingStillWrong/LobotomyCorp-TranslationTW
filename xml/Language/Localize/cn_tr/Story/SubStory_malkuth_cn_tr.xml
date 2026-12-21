@@ -7,7 +7,7 @@
   <text id="malkuth1_intro_m3">非常歡迎您入職腦葉公司，主管！</text>
   <text id="malkuth1_intro_a1">雖然我不想打擾這感動的時刻，但在腦葉公司裡，每一分鐘都有其重要的價值，Malkuth。簡單自我介紹後，就快去準備即將召開的會議吧。</text>
   <text id="malkuth1_intro_m4">嗯……安潔拉小姐的心情看起來似乎不太好……</text>
-  <text id="malkuth1_intro_m5">啊！不只是我，還有很多Sephiroth都想見主管您一面！</text>
+  <text id="malkuth1_intro_m5">啊！不只是我，還有很多Sephirot都想見主管您一面！</text>
   <text id="malkuth1_intro_m6">或許……不是全部……</text>
   <text id="malkuth1_intro_m7">差點忘了自我介紹！我是Malkuth！負責統率指揮部！</text>
   <text id="malkuth1_intro_m8">正因為是指揮部，所以我們的責任也格外重大！</text>
@@ -39,7 +39,7 @@
   <text id="malkuth1_intro_m2_1">……</text> <!-- 선택지 2를 고른 경우-->
   <text id="malkuth1_intro_m2_2">那麼請您記住，主管：</text> <!-- 선택지 2를 고른 경우-->
   <text id="malkuth1_intro_m2_3">從他說出「辦不到」的那一刻起，他就不再是我們指揮部的職員了。</text> <!-- 선택지 2를 고른 경우-->
-  <text id="malkuth1_intro_m2_4">指揮部位於所有Sephiroth的最頂層。如果指揮部崩潰了，其他所有Sephiroth接連崩潰也只是時間問題！</text> <!-- 선택지 2를 고른 경우-->
+  <text id="malkuth1_intro_m2_4">指揮部位於所有Sephirot的最頂層。如果指揮部崩潰了，其他所有Sephirot接連崩潰也只是時間問題！</text> <!-- 선택지 2를 고른 경우-->
   <text id="malkuth1_intro_m2_5">我一開始也非常吃力，</text> <!-- 선택지 2를 고른 경우-->
   <text id="malkuth1_intro_m2_6">但我真的很努力去做了！</text><!-- 선택지 2를 고른 경우-->
   <text id="malkuth1_intro_m2_7">所以，「辦不到」這種話是沒有意義的。</text> <!-- 선택지 2를 고른 경우-->
@@ -49,7 +49,7 @@
 
   <text id="malkuth2_intro_a1">上次的會面是否有點混亂？</text> <!-- 화자 : 앤젤라-->
   <text id="malkuth2_intro_a2">通常情況下，我負責管理室的安全。</text> <!-- 화자 : 앤젤라-->
-  <text id="malkuth2_intro_a3">但看來，我沒能細緻關照到Sephiroth會議室那邊。</text> <!-- 화자 : 앤젤라-->
+  <text id="malkuth2_intro_a3">但看來，我沒能細緻關照到Sephirot會議室那邊。</text> <!-- 화자 : 앤젤라-->
   <text id="malkuth2_intro_a4">聽說您讓一名指揮部職員「離職」了。</text> <!-- 화자 : 앤젤라-->
   <text id="malkuth2_intro_a5">幹的好。</text> <!-- 화자 : 앤젤라-->
   <text id="malkuth2_intro_a6">不過您知道在我們公司，「離職」意味著什麼嗎？</text> <!-- 화자 : 앤젤라-->
@@ -124,9 +124,9 @@
   <text id="malkuth4_intro_m12">大家別都沉默著，不說點什麼嗎？</text>
   <text id="malkuth4_intro_m13">……</text>
   <text id="malkuth4_intro_m14">對了，大家能親自來找我，我真的很開心！</text>
-  <text id="malkuth4_intro_m15">下次找時間來讓上層的Sephiroth聚一聚吧！</text>
+  <text id="malkuth4_intro_m15">下次找時間來讓上層的Sephirot聚一聚吧！</text>
   <text id="malkuth4_intro_a1">我會通知他們的。</text>
-  <text id="malkuth4_intro_a2">指揮部職員的精神污染度已經突破上限，其他Sephiroth難道只是袖手旁觀嗎？</text>
+  <text id="malkuth4_intro_a2">指揮部職員的精神污染度已經突破上限，其他Sephirot難道只是袖手旁觀嗎？</text>
   <text id="malkuth4_intro_a3">指揮部應對考驗失敗。</text>
   <text id="malkuth4_intro_a4">立刻進行人員補充後設法鎮壓考驗。我會命令其他部門提供支援的。</text>
 
@@ -201,7 +201,7 @@
   <text id="malkuth6_intro_m6">您說的話真讓人摸不著頭緒呢。</text>
   <text id="malkuth6_intro_m7">有時候，我覺得主管您是不是把我們錯當成人類了。</text>
   <text id="malkuth6_intro_m8">我感覺好像做了個很久沒做過的夢一樣。</text>
-  <text id="malkuth6_intro_m9">聽其他Sephiroth說，我好像對設施造成了很大的破壞。</text>
+  <text id="malkuth6_intro_m9">聽其他Sephirot說，我好像對設施造成了很大的破壞。</text>
   <text id="malkuth6_intro_m10">……</text>
   <text id="malkuth6_intro_m11">主管，您明白那種感覺嗎？</text>
   <text id="malkuth6_intro_m12">就像沒有地圖在海上航行一樣。</text>

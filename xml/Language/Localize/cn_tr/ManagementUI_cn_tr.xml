@@ -250,8 +250,8 @@
   <text id="SefiraBossCondition_checkpoint">- 無法在「記憶刻印日」抑制Sephirah的核心</text> 
   <text id="SefiraBossCondition_day">- Day {1}後才能抑制此Sephirah的核心</text><!-- {0} : day, {1} : day-1 -->
   <text id="SefiraBossCondition_mission">- 完成{0}指派的第{1}個任務</text>
-  <text id="SefiraBossCondition_up">- 需先抑制ASIYAH（上層）所有Sephiroth的核心</text>
-  <text id="SefiraBossCondition_middle">- 需先抑制BRIAH（中層）所有Sephiroth的核心</text>
+  <text id="SefiraBossCondition_up">- 需先抑制ASIYAH（上層）所有Sephirot的核心</text>
+  <text id="SefiraBossCondition_middle">- 需先抑制BRIAH（中層）所有Sephirot的核心</text>
   <text id="SefiraBossCondition">[Sephirah核心抑制的條件]</text>
   <text id="SefiraBossSessionStart">抑制核心</text>
   <text id="SefiraBoss_Button_Normal">抑制Sephirah的核心</text>
@@ -285,7 +285,7 @@
 
   <text id="StoryView_Title">劇情閲覽</text>
   <text id="StoryView_Day">每日紀錄</text>
-  <text id="StoryView_Sefira">Sephiroth對話</text>
+  <text id="StoryView_Sefira">Sephirot對話</text>
   <text id="StoryView_Ending">結局</text>
   <text id="StoryView_Seed">光之種</text>
 

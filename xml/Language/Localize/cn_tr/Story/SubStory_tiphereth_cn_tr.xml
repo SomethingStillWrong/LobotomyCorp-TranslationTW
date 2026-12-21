@@ -19,9 +19,9 @@
   <text id="tiphereth1_intro_ta4">既然主管你到了這裡，那些「異想體是什麼」之類的無聊廢話，應該不需要我再說明了嗎？</text>
   <text id="tiphereth1_intro_ta5">如果讓我失望了，就算你是主管，我也不會輕易放過你。</text>
   <text id="tiphereth1_intro_tb3">但我相信您會做得很好。</text>
-  <text id="tiphereth1_intro_ta6">還有一點要提醒，最好不要把我們和上層Sephiroth相提並論，他們就是一群蠢貨。</text>
+  <text id="tiphereth1_intro_ta6">還有一點要提醒，最好不要把我們和上層Sephirot相提並論，他們就是一群蠢貨。</text>
   <text id="tiphereth1_intro_tb4">但從技術層面來看，我們並沒有太大差異。</text>
-  <text id="tiphereth1_intro_ta7">我的意思是，他們明明沒什麼事做，卻最會裝忙。真不敢相信我們和他們都是Sephiroth。</text>
+  <text id="tiphereth1_intro_ta7">我的意思是，他們明明沒什麼事做，卻最會裝忙。真不敢相信我們和他們都是Sephirot。</text>
   <text id="tiphereth1_intro_ta8">嗯，總之，到了中央總部，真正的故事才剛剛開始。這句話對你是打擊還是鼓勵，我都不在乎。我只在意能不能做好自己份內的工作。</text>
   <text id="tiphereth1_intro_tb5">我希望這對您是一種鼓勵。</text>
   <text id="tiphereth1_intro_n1">你好，Tiphereth。</text> <!-- 화자 : 네짜흐-->
@@ -32,13 +32,13 @@
   <text id="tiphereth1_intro_tb7">放著就好，Netzach。我審核後再通知你。</text>
   <text id="tiphereth1_intro_ta11">Tiphereth你就是心太軟，對Netzach那種成癮者根本不用這麼客氣，這樣遲早會染上和上層一樣的毛病。而且他提交的時間比我規定的期限還晚了兩天！</text>
   <text id="tiphereth1_intro_tb8">但Netzach只要下定決心做事，其實能做得很好。妳明明也知道。</text>
-  <text id="tiphereth1_intro_ta12">結果不是重點。安潔拉小姐對我們Sephiroth太放任了。換作是我，就會毫不猶豫地嚴懲那些在公司裡閒晃的成癮者。</text>
+  <text id="tiphereth1_intro_ta12">結果不是重點。安潔拉小姐對我們Sephirot太放任了。換作是我，就會毫不猶豫地嚴懲那些在公司裡閒晃的成癮者。</text>
   <text id="tiphereth1_intro_n3">既然這樣，那妳和Yesod應該很聊得來吧？你們兩個可以認真討論一下引入扣分制度，這會很有建設性……</text>
   <text id="tiphereth1_intro_ta13">哎呀，吵死了！快點滾回你的上層去，那才是你該待的地方。</text>
   <text id="tiphereth1_intro_n4">我正準備走了呢。那我就走了，Tiphereth。</text>
   <text id="tiphereth1_intro_tb9">嗯，再見，Netzach。</text> <!-- 네짜흐 퇴장-->
-  <text id="tiphereth1_intro_ta14">上層的Sephiroth過得太安逸了。雖然這不代表我對其他中層Sephiroth就滿意……</text>
-  <text id="tiphereth1_intro_tb10">我很喜歡中層的Sephiroth，他們都很有趣，跟他們聊天時總是不知不覺就笑出來。</text>
+  <text id="tiphereth1_intro_ta14">上層的Sephirot過得太安逸了。雖然這不代表我對其他中層Sephirot就滿意……</text>
+  <text id="tiphereth1_intro_tb10">我很喜歡中層的Sephirot，他們都很有趣，跟他們聊天時總是不知不覺就笑出來。</text>
   <text id="tiphereth1_intro_ta15">我都說過多少次了，不能輕易露出笑容，必須要嚴厲苛刻才行！因為我們是中央總部！</text>
   <text id="tiphereth1_intro_tb11">我知道啦，Tiphereth。話說回來，主管不是還有事嗎？</text>
   <text id="tiphereth1_intro_ta16">啊，你還在這啊。那好，我給你安排些工作，可別想著偷懶。</text>
@@ -118,7 +118,7 @@
 
   <!-- 에피소드 4-->
 
-  <text id="tiphereth4_intro_a1">主管，您眼中的Sephiroth，看起來是什麼樣子的？</text> <!-- 화자 : 앤젤라--> 
+  <text id="tiphereth4_intro_a1">主管，您眼中的Sephirot，看起來是什麼樣子的？</text> <!-- 화자 : 앤젤라--> 
   <text id="tiphereth4_intro_a2">您肯定會認為，他們看起來是和您毫無二致的人類的樣子。</text> <!-- 화자 : 앤젤라-->
   <text id="tiphereth4_intro_a3">會笑也會皺眉，會做出各種表情，或許比我還要生動得多。</text> <!-- 화자 : 앤젤라-->
   <text id="tiphereth4_intro_a4">但您知道嗎？</text> <!-- 화자 : 앤젤라-->
@@ -138,7 +138,7 @@
   <text id="tiphereth4_intro_tta2_1">看你這表情，像是聽到什麼新東西似的，我們是機器，不都反覆說過很多次了嗎？</text> <!-- 선택지 2번 고를 경우-->
   <text id="tiphereth4_intro_tta2">我每次都看不夠你那表情。</text>
   <text id="tiphereth4_intro_tta3">實話告訴你吧。這部分總是很無聊，但你露出那種表情的那片刻，我才覺得有些好笑了。</text>
-  <text id="tiphereth4_intro_tta4">你以為只有我才這樣嗎？你至今為止遇到的所有Sephiroth，以及今後將要遇到的Sephiroth，模樣全都和我一樣。</text>
+  <text id="tiphereth4_intro_tta4">你以為只有我才這樣嗎？你至今為止遇到的所有Sephirot，以及今後將要遇到的Sephirot，模樣全都和我一樣。</text>
   <text id="tiphereth4_intro_tta5">這都多虧了那了不起的《人工智慧倫理修訂案》。</text>
   <text id="tiphereth4_intro_tta6">而這裡，</text>
   <text id="tiphereth4_intro_tta7">是我們誕生的地方，也是總有一天要回歸的地方。</text>
@@ -218,7 +218,7 @@
   <text id="tiphereth5_intro_ta11">我好像總是在犯錯，Tiphereth……</text>
   <text id="tiphereth5_intro_tb17">我不是在幫妳嗎？很快，妳自己也能做得很好的。</text>
   <!-- 화면 전환 (시간의 흐름)-->
-  <text id="tiphereth5_intro_ta12">我們做到了！其他Sephiroth可能都做不到這麼快吧？</text>
+  <text id="tiphereth5_intro_ta12">我們做到了！其他Sephirot可能都做不到這麼快吧？</text>
   <text id="tiphereth5_intro_ta13">說不定我們是比想像中更合拍的搭檔呢！</text>
   <text id="tiphereth5_intro_tb18">是啊，我也這麼想。</text>
   <!-- 화면 전환 (시간의 흐름)-->
