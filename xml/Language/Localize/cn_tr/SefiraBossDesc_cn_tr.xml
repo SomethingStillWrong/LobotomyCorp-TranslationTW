@@ -4,7 +4,7 @@
   <text id="boss_seed">光之種萌發</text>
 
   <text id="boss_recive_mission_up_txt">逆卡巴拉因Sephirah崩潰而顯現</text>
-  <text id="boss_recive_mission_down_txt">需要進行Sephirah核心抑制</text>
+  <text id="boss_recive_mission_down_txt">需要對Sephirah的核心進行抑制</text>
 
   <!--Tutorial Texts-->
   <text id="boss_tutorial_0">若未完成該Sephirah的所有任務與劇情，此處將不會顯示按鈕。</text>
@@ -218,55 +218,63 @@
   <!--gebura-->
   <text id="boss_geburah_clear">無效化Gebura的核心</text>
   <text id="boss_geburah_condition">殷紅迷霧已然歸來</text>
-  <text id="boss_geburah_reward_0">使用獨立PE-Box製作E.G.O的可製作上限增加1件（最高為5件）</text>
-  <text id="boss_geburah_default_0">我要把這裡，還有所有像這樣的地方，全部毀掉。</text>
-  <text id="boss_geburah_default_1">什麼都沒能守護住的我，如今還剩下什麼？</text>
-  <text id="boss_geburah_default_2">就憑你這種弱者，也想來阻止我？</text>
-  <text id="boss_geburah_default_3">我來讓你見識見識，什麼才叫E.G.O的真用法。</text>
-  <text id="boss_geburah_overload1_0">我，從痛苦中走了出來的殷紅迷霧，回來了。</text>
-  <text id="boss_geburah_overload1_1">我已不再是從前那個脆弱的我。肢體斷了可以更換，身軀碎了也能修復。</text>
-  <text id="boss_geburah_overload2_0">有些東西，就算經歷漫長的沖刷，也從未褪色。</text>
-  <text id="boss_geburah_overload2_1">那毒藥般的仇恨將我吞噬殆盡，卻也讓我再次睜開雙眼。</text>
-  <text id="boss_geburah_overload3_0">有些東西，就算身處凜冽的寒冷，也從未冷卻。</text>
-  <text id="boss_geburah_overload3_1">怪物總是殺人，那罪惡沒有盡頭，而我的降臨，是為了懲戒。</text>
-  <text id="boss_geburah_overload4_0">要走的路漫長而又遙遠，但我怒火未熄，依然向前狂奔。</text>
-  <text id="boss_geburah_finish_0">啊，要破碎了……但就算化成了灰，我也絕不會放開手中的武器……</text>
-  <text id="boss_geburah_story_finish">守護他人的膽魄</text>
+
+  <text id="boss_geburah_reward_0">使用獨立PE-Box製作的E.G.O可製作上限增加1件（最高為5件）</text>
+
+  <text id="boss_geburah_default_0">我要毀掉所有像這樣的地方。</text>
+  <text id="boss_geburah_default_1">什麼都沒能守住的我，還剩下什麼？</text>
+  <text id="boss_geburah_default_2">就憑你們這種弱者，也想來和我交手？</text>
+  <text id="boss_geburah_default_3">就讓我親自給你看看E.G.O該怎麼用。</text>
+
+  <text id="boss_geburah_overload1_0">我回來了，從痛苦之中走出來的殷紅迷霧。</text>
+  <text id="boss_geburah_overload1_1">我可不像以前那麼脆弱。斬斷了可以更換，碎裂了也能修復。</text>
+
+  <text id="boss_geburah_overload2_0">有些東西，就算放了很久也無法被淡化。</text>
+  <text id="boss_geburah_overload2_1">像毒一樣的仇恨將我徹底消滅，卻又讓我再次睜開雙眼。</text>
+
+  <text id="boss_geburah_overload3_0">有些東西，就算放了很久也無法被冷卻。</text>
+  <text id="boss_geburah_overload3_1">怪物總是在殺人，那份罪惡沒有盡頭。而我的降臨正是為了懲戒。</text>
+
+  <text id="boss_geburah_overload4_0">要走的路漫長而又遙遠，但我怒火未熄，不斷向前奔跑著。</text>
 
 
+  <text id="boss_geburah_finish_0">啊，要破碎了……就算化成了灰，我也絕不會放開手中的劍……</text>
+
+
+  <text id="boss_geburah_story_finish">膽魄：守護</text>
 
   <text id="boss_geburah_battle_0">赤瞳！</text>
   <text id="boss_geburah_battle_1">懺悔！</text>
-  <text id="boss_geburah_battle_2">碎開！</text>
+  <text id="boss_geburah_battle_2">爆開！</text>
   <text id="boss_geburah_battle_3">滲透天堂！</text>
   <text id="boss_geburah_battle_4">開啟黃金之路！</text>
-  <text id="boss_geburah_battle_5">一無所有！</text>
-  <text id="boss_geburah_battle_6">劈砍！</text>
-  <text id="boss_geburah_battle_7">重頭再來！</text>
+  <text id="boss_geburah_battle_5">一無所剩！</text>
+  <text id="boss_geburah_battle_6">斬斷！</text>
+  <text id="boss_geburah_battle_7">來，從頭開始！</text>
   <text id="boss_geburah_battle_8">寂靜樂章！</text>
-  <text id="boss_geburah_battle_9">柔和連奏！</text>
-  <text id="boss_geburah_battle_10">拜托了，夥伴！</text>
+  <text id="boss_geburah_battle_9">連奏！</text>
+  <text id="boss_geburah_battle_10">拜託了，夥伴！</text>
   <text id="boss_geburah_battle_11">只剩血霧！</text>
-  <text id="boss_geburah_battle_12">還不夠！</text>
-  <text id="boss_geburah_battle_13">我也不是毫無準備！</text>
-  <text id="boss_geburah_battle_14">暗哂！</text>
-  <text id="boss_geburah_battle_15">吞噬！</text>
+  <text id="boss_geburah_battle_12">就這樣還不夠！</text>
+  <text id="boss_geburah_battle_13">我可沒在那閒著！</text>
+  <text id="boss_geburah_battle_14">笑靨！</text>
+  <text id="boss_geburah_battle_15">被吞噬吧！</text>
   <text id="boss_geburah_battle_16">正義裁決！</text>
   <text id="boss_geburah_battle_17">審判！</text>
-  <text id="boss_geburah_battle_18">讓我們看看結局！</text>
-  <text id="boss_geburah_battle_19">結局已至……</text>
+  <text id="boss_geburah_battle_18">看看結局吧！</text>
+  <text id="boss_geburah_battle_19">為此降臨終末……</text>
   <text id="boss_geburah_battle_20">在我眼前被撕碎吧！</text>
   <text id="boss_geburah_battle_21">滾！</text>
-  <text id="boss_geburah_battle_22">別想攔我！</text>
+  <text id="boss_geburah_battle_22">別擋我！</text>
   <text id="boss_geburah_battle_23">太弱了！</text>
   <text id="boss_geburah_battle_24">狩獵，開始！</text>
   <text id="boss_geburah_battle_25">開啟國王之路！</text>
-  <text id="boss_geburah_battle_26">為什麼仍不如以往……</text>
-  <text id="boss_geburah_battle_27">我要粉碎你……</text>
-  <text id="boss_geburah_battle_28">我要殺了你……</text>
-  <text id="boss_geburah_battle_29">難以停下……</text>
+  <text id="boss_geburah_battle_26">已經不如以往了嗎……</text>
+  <text id="boss_geburah_battle_27">我要粉碎……</text>
+  <text id="boss_geburah_battle_28">我要殺……</text>
+  <text id="boss_geburah_battle_29">不能停……</text>
   <text id="boss_geburah_battle_30">還差得遠……</text>
-  <text id="boss_geburah_battle_31">直到最後，即便擁有了這份力量，我仍舊什麼都沒能達成。</text>
+  <text id="boss_geburah_battle_31">到頭來，憑這股力量還是什麼都辦不成。</text>
 
  <!-- Binah-->
 
