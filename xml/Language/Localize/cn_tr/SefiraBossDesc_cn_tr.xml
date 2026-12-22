@@ -335,38 +335,38 @@
 
   <!-- hokma-->
 
-  <text id="boss_chokhmah_clear">完成10級逆卡巴拉熔毀+滿足今日能源配額指標</text>
-  <text id="boss_chokhmah_condition">滴答……滴答……偵測到時間流逝出現異常。</text>
+  <text id="boss_chokhmah_clear">完成10級逆卡巴拉熔毀+滿足今日能源配額</text>
+  <text id="boss_chokhmah_condition">滴答……滴答……偵測到時間流逝出現異常</text>
 
-  <text id="boss_chokhmah_reward_0">員工的所有能力值基礎增長上限提高至130。</text>
-  <text id="boss_chokhmah_reward_1">僱用員工時，可直接將美德等級訓練至EX級。</text>
+  <text id="boss_chokhmah_reward_0">員工的所有能力值基礎增長上限提高至130</text>
+  <text id="boss_chokhmah_reward_1">僱用員工時，可直接將美德等級訓練至EX級</text>
 
   <text id="boss_chokhmah_default_0">我們非得改變不可嗎？</text>
-  <text id="boss_chokhmah_default_1">所有喜愛您的人，不都正齊聚於此嗎？</text>
-  <text id="boss_chokhmah_default_2">在此地，一切只會不斷重演。我們不會失去任何人。</text>
+  <text id="boss_chokhmah_default_1">喜歡您的人們，不都好不容易才聚在一起了嗎？</text>
+  <text id="boss_chokhmah_default_2">至少在此地只會不斷重複。我們不會失去任何人。</text>
 
   <text id="boss_chokhmah_battle_0">請不要無故虛擲時光。</text>
   <text id="boss_chokhmah_battle_1">對我們而言，每個瞬間都彌足珍貴。</text>
 
   <text id="boss_chokhmah_battle_2">沉默總是伴隨著代價。</text>
-  <text id="boss_chokhmah_battle_3">而我，一直在為此付出代價。</text>
+  <text id="boss_chokhmah_battle_3">我總是在付出代價。</text>
 
-  <text id="boss_chokhmah_overload1_0">為什麼非要讓我們離開？</text>
-  <text id="boss_chokhmah_overload1_1">我想與所有人、與您，永遠地留在這裡。</text>
-  <text id="boss_chokhmah_overload1_2">請別奪走我手中所剩無幾的珍寶。</text>
+  <text id="boss_chokhmah_overload1_0">為何要送我們離開？</text>
+  <text id="boss_chokhmah_overload1_1">我想和所有人，還有您，永遠留在這裡。</text>
+  <text id="boss_chokhmah_overload1_2">請不要奪走我手中所剩無幾的寶物。</text>
 
 
-  <text id="boss_chokhmah_overload2_0">您從來都不知該在何時停下。而這一次，我會徹底阻止您。</text>
-  <text id="boss_chokhmah_overload2_1">我不明白。您究竟還要付出多少犧牲，又想從中得到什麼？</text>
-  <text id="boss_chokhmah_overload2_2">我不想改變，也不想遺忘。我只想，讓這一切就此停留。</text>
+  <text id="boss_chokhmah_overload2_0">您總是不知道該在何時停下。這一次，我會徹底阻止您。</text>
+  <text id="boss_chokhmah_overload2_1">我不明白，您究竟還要付出多少犧牲、又想得到什麼？</text>
+  <text id="boss_chokhmah_overload2_2">我不想改變，也不想忘記，只想就此停留。</text>
   <text id="boss_chokhmah_overload2_3">我無法理解，也無法認同。</text>
 
 
 
-  <text id="boss_chokhmah_finish_0">原來，您是可以繼續前進的啊……</text>
+  <text id="boss_chokhmah_finish_0">原來，您是可以向前邁進的啊……</text>
 
 
-  <text id="boss_chokhmah_story_finish">銘目：接納過去，創造未來</text>
+  <text id="boss_chokhmah_story_finish">目：接納過去、創造未來</text>
 
   <!--Kether Boss Session-->
   <text id="boss_kether_clear_0">證明</text>
