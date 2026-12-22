@@ -280,47 +280,53 @@
 
   <text id="boss_binah_clear">無效化Binah的核心</text> 
   <text id="boss_binah_condition">調律者已然蘇醒</text>
-  <text id="boss_binah_reward_0">即使員工死亡，身上的E.G.O裝備也不會損壞丟失</text>
-  <text id="boss_binah_default_0">這一次，你能憑藉自己的力量阻止我嗎？</text>
-  <text id="boss_binah_default_1">這一次，試著不依靠她的力量來阻止我。</text>
-  <text id="boss_binah_default_2">昔日的感覺又回來了。</text>
-  <text id="boss_binah_default_3">這副軀體竟還能保有這份力量，很有趣，卻也很微弱。</text>
-  <text id="boss_binah_overload1_0">這副軀殼，仍然受限於許多制約。</text>
-  <text id="boss_binah_overload1_1">若能早點知曉此處所藏的力量，我們或許也能對其好好利用。</text>
-  <text id="boss_binah_overload1_2">你又試圖瞞著首腦，在這裡進行你那魯莽的計畫了。</text> 
-  <text id="boss_binah_overload2_0">若你無法超越我，你的下場也不過是被首腦踐踏致死。</text>
-  <text id="boss_binah_overload2_1">就算打破了這道枷鎖，也只是暫時的。</text>
-  <text id="boss_binah_overload2_2">你逃不出我們的手掌心。</text>
-  <text id="boss_binah_overload2_3">就算能從這座監獄逃脫，孤身一人的你，又能做得了什麼？</text>
+
+  <text id="boss_binah_reward_0">即使員工死亡，身上的E.G.O裝備也不會損壞</text>
+
+  <text id="boss_binah_default_0">這一次，你能憑藉自己的力量來阻止我嗎？</text>
+  <text id="boss_binah_default_1">這一次，沒有她的協助，試著來阻止我吧。</text>
+  <text id="boss_binah_default_2">昔日的感覺回來了。</text>
+  <text id="boss_binah_default_3">這具身體也能使用這樣的力量。雖然有趣，但也很微弱。</text>
+
+  <text id="boss_binah_overload1_0">這具身體的制約太多了。</text>
+  <text id="boss_binah_overload1_1">要是能早點知曉此處的力量，我們或許也能將其利用了。</text>
+  <text id="boss_binah_overload1_2">你瞞著首腦，又在這裡進行魯莽之事了啊。</text> 
+
+  <text id="boss_binah_overload2_0">如果你無法超越我，到頭來也只會被首腦踐踏。</text>
+  <text id="boss_binah_overload2_1">就算掙斷了這道枷鎖，也只是暫時的。</text>
+
+  <text id="boss_binah_overload2_2">你是無法擺脫我們的。</text>
+  <text id="boss_binah_overload2_3">就算逃出了這座監獄，你認為自己一人能做些什麼？</text>
+  
   <text id="boss_binah_finish_0">是啊，能做到這種程度，或許值得我繼續觀察下去了。</text>
-  <text id="boss_binah_story_finish">鎖眼：直面恐懼，斬斷枷鎖</text> 
+  <text id="boss_binah_story_finish">眼：掙斷枷鎖、直面恐懼</text> 
 
 
-  <text id="boss_binah_battle_0">散開。</text>
-  <text id="boss_binah_battle_1">妖靈。</text>
-  <text id="boss_binah_battle_2">分析，壓縮，展開。</text>
-  <text id="boss_binah_battle_3">別站在我眼前。</text>
+  <text id="boss_binah_battle_0">散開吧。</text>
+  <text id="boss_binah_battle_1">妖靈們啊。</text>
+  <text id="boss_binah_battle_2">分析、壓縮、展開。</text>
+  <text id="boss_binah_battle_3">別站在我面前。</text>
   <text id="boss_binah_battle_4">涌起。</text>
   <text id="boss_binah_battle_5">塌落。</text>
   <text id="boss_binah_battle_6">共鳴。</text>
-  <text id="boss_binah_battle_7">鑰匙，凝聚。</text>
-  <text id="boss_binah_battle_8">集中。</text>
-  <text id="boss_binah_battle_9">開啟。</text>
-  <text id="boss_binah_battle_10">汎濫。</text>
-  <text id="boss_binah_battle_11">出來。</text>
-  <text id="boss_binah_battle_12">崩解。</text>
-  <text id="boss_binah_battle_13">開門。</text>
-  <text id="boss_binah_battle_14">共沉淪於此。</text>
-  <text id="boss_binah_battle_15">困。</text>
-  <text id="boss_binah_battle_16">你未能讓我彎腰屈服。</text>
-  <text id="boss_binah_battle_17">淡去。</text>
-  <text id="boss_binah_battle_18">你的機會，就此錯過。</text>
-  <text id="boss_binah_battle_19">浪潮再次翻騰。</text>
-  <text id="boss_binah_battle_20">獨自一人，無法阻擋這股流向。</text>
+  <text id="boss_binah_battle_7">密鑰，凝聚。</text>
+  <text id="boss_binah_battle_8">集束。</text>
+  <text id="boss_binah_battle_9">開。</text>
+  <text id="boss_binah_battle_10">肆虐吧。</text>
+  <text id="boss_binah_battle_11">出來吧。</text>
+  <text id="boss_binah_battle_12">崩解吧。</text>
+  <text id="boss_binah_battle_13">我來為你開門吧。</text>
+  <text id="boss_binah_battle_14">共沉沒於此。</text>
+  <text id="boss_binah_battle_15">睡意襲來。</text>
+  <text id="boss_binah_battle_16">你沒能讓我屈服。</text>
+  <text id="boss_binah_battle_17">正在淡去。</text>
+  <text id="boss_binah_battle_18">你錯過機會了。</text>
+  <text id="boss_binah_battle_19">浪潮將再次湧動。</text>
+  <text id="boss_binah_battle_20">獨自一人，無法阻止這股流向。</text>
   <text id="boss_binah_battle_21">不錯。</text>
-  <text id="boss_binah_battle_22">幼稚。</text>
-  <text id="boss_binah_battle_23">你的雙手，阻擋不了這股奔湧的流向。</text>
-  <text id="boss_binah_battle_24">僅用你自己的力量來阻止我。</text>
+  <text id="boss_binah_battle_22">這就是你的幼稚。</text>
+  <text id="boss_binah_battle_23">你的掌心，無法阻止龐大的流向。</text>
+  <text id="boss_binah_battle_24">試著只憑你自己的力量來阻止我。</text>
 
   <text id="overload_golden">黃金熔毀</text>
   <text id="overload_blackfog">黑霧熔毀</text>
