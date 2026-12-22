@@ -130,7 +130,7 @@
     <cn_tr>
       <name>聯合指揮</name>
       <short>允許員工進行&#13;&#10;跨部門工作</short>
-      <current>透過聯合指揮訓練，實現部門之間的交&#13;&#10;叉工作指令。</current>
+      <current>透過聯合指揮訓練，實現部門之間的交&#13;&#10;叉工命令。</current>
       <next></next>
     </cn_tr>
     <ru>
