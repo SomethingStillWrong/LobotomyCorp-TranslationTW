@@ -103,7 +103,7 @@
 
   <text id="boss_netzach_finish_0">即使呼吸已經停止，但生命再次呼喚我的話……</text>
 
-  <text id="boss_netzach_story_finish">勇氣：繼續活著</text>
+  <text id="boss_netzach_story_finish">「勇氣：繼續活著」</text>
 
 
   <!--Hod-->
@@ -134,7 +134,7 @@
   <text id="boss_hod_finish_0">也許從一開始，我就不是個好人……</text>
 
 
-  <text id="boss_hod_story_finish">希望：成為更好的自己</text>
+  <text id="boss_hod_story_finish">「希望：成為更好的自己」</text>
 
 
   <!--Tiphereth-->
@@ -176,7 +176,7 @@
 
   <text id="boss_tipererth1_finish_0">這一切，都是值得的嗎？</text>
 
-  <text id="boss_tipererth1_story_finish">期待：存在的意義</text>
+  <text id="boss_tipererth1_story_finish">「期待：存在的意義」</text>
 
 
   <!--chesed-->
@@ -212,7 +212,7 @@
 
   <text id="boss_chesed_finish_0">終於啊……我的世界要崩碎了嗎？</text>
 
-  <text id="boss_chesed_story_finish">他人：甘願信任並託付</text>
+  <text id="boss_chesed_story_finish">「他人：甘願信任並託付」</text>
 
 
   <!--gebura-->
@@ -241,7 +241,7 @@
   <text id="boss_geburah_finish_0">啊，要破碎了……就算化成了灰，我也絕不會放開手中的劍……</text>
 
 
-  <text id="boss_geburah_story_finish">膽魄：守護</text>
+  <text id="boss_geburah_story_finish">「膽魄：守護」</text>
 
   <text id="boss_geburah_battle_0">赤瞳！</text>
   <text id="boss_geburah_battle_1">懺悔！</text>
