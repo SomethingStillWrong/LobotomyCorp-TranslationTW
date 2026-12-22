@@ -363,76 +363,76 @@
 
 
 
-  <text id="boss_chokhmah_finish_0">原來，您是可以向前邁進的啊……</text>
+  <text id="boss_chokhmah_finish_0">原來，您是可以往前邁進的啊……</text>
 
 
   <text id="boss_chokhmah_story_finish">目：接納過去、創造未來</text>
 
   <!--Kether Boss Session-->
   <text id="boss_kether_clear_0">證明</text>
-  <text id="boss_kether_condition_0">鎮壓「白色的午夜」+滿足今日能源配額指標</text>
+  <text id="boss_kether_condition_0">鎮壓「白色的午夜」+滿足今日能源配額</text>
   <text id="boss_kether_clear_1">倦怠與等待</text>
-  <text id="boss_kether_condition_1">完成6級逆卡巴拉熔毀等級+滿足今日能源配額指標</text>
+  <text id="boss_kether_condition_1">完成6級逆卡巴拉熔毀+滿足今日能源配額</text>
   <text id="boss_kether_clear_2">後悔與贖罪</text>
-  <text id="boss_kether_condition_2">逆卡巴拉熔毀等級達到10級+滿足今日能源配額指標，或鎮壓「殷紅迷霧」</text>
+  <text id="boss_kether_condition_2">逆卡巴拉熔毀等級達到10級+滿足今日能源配額，或鎮壓「殷紅迷霧」</text>
   <text id="boss_kether_clear_3">自由與救贖</text>
-  <text id="boss_kether_condition_3">逆卡巴拉熔毀等級達到10級+滿足今日能源配額指標，或鎮壓「調律者」</text> 
+  <text id="boss_kether_condition_3">完成10級逆卡巴拉熔毀+滿足今日能源配額，或鎮壓「調律者」</text> 
   <text id="boss_kether_clear_4">光之樹</text>
-  <text id="boss_kether_condition_4">滿足今日能源配額指標</text>
+  <text id="boss_kether_condition_4">滿足今日能源配額</text>
 
 
   <!-- 47일 케테르 (아벨) -->
-  <text id="boss_kether_overload1_E1_0">我們當初連該往何處去都不知道。事到如今，你還以為能變好嗎？不可能。</text>
-  <text id="boss_kether_overload1_E1_1">一個人連站都站不穩，又談何前行呢？</text>
-  <text id="boss_kether_overload1_E1_2">記住以利亞的結局，記住她無法站立、只能在地上爬行的模樣……</text>
-  <text id="boss_kether_overload1_E1_3">即便在此刻，回頭才是對所有人最好的選擇。誰知道呢，或許我們這不可饒恕的罪孽，也能因此減輕分毫？</text>
+  <text id="boss_kether_overload1_E1_0">我們連該往何處去都不知道。事到如今，你還以為能好轉嗎？不。</text>
+  <text id="boss_kether_overload1_E1_1">連站都站不穩，又談何前行呢？</text>
+  <text id="boss_kether_overload1_E1_2">記住以利亞的結局——那連站都站不穩、在地上爬行的模樣……</text>
+  <text id="boss_kether_overload1_E1_3">即便是此刻，回頭才是為了大家啊。誰知道呢，我們不可饒恕的罪孽，或許也能因此減輕分毫？</text>
 
-  <text id="boss_kether_overload2_E1_0">即使身邊的人接連倒下，也得若無其事地為明天做準備。我們的心，正被絕望淹沒。</text>
-  <text id="boss_kether_overload2_E1_1">必須忍耐的心會引發幻痛，讓身體產生彷彿有蟲子在爬的錯覺。</text>
-  <text id="boss_kether_overload2_E1_2">我們必須做到。因為來時的路已太過遙遠。然而一旦崩潰，一切便如高塔般開始瓦解。</text>
-  <text id="boss_kether_overload2_E1_3">只能執著於規則，不容許自己有一絲悲傷。除此之外，別無他法。你也是這麼想的，對吧？</text>
-
-
-  <text id="boss_kether_overload3_E1_0">米歇爾曾是年輕又膽怯的職員。因為害怕這個世界，她選擇了告密。但若那時我們多給她點關心，她或許就不會因為膽怯而提前逃跑了。</text>
-  <text id="boss_kether_overload3_E1_1">我們曾以為是希望的一切，最後全都化為絕望，向我們逼近。</text>
-  <text id="boss_kether_overload3_E1_2">這裡又怎麼可能變得更好呢？剩下的只會是每況愈下。</text>
-
-  <text id="boss_kether_overload4_E1_0">只有我活了下來。為了活下去，我苟延殘喘。我曾以為，只要能活下去就行。多麼愚蠢。</text>
-  <text id="boss_kether_overload4_E1_1">或許，我們的靈魂早已死去。就像卡門曾經深深痛惜的那些「靈魂已死之人」。</text>
-  <text id="boss_kether_overload4_E1_2">繼續留在這裡也毫無意義。拜託你，到此為止吧。</text>
-  <text id="boss_kether_overload4_E1_3">你曾告訴喬凡尼，說能救回卡門。但請仔細想想：當你引領他走向長眠時，你的心真的是真誠的嗎？</text>
+  <text id="boss_kether_overload2_E1_0">就算在身邊的人倒下，也得若無其事地為明天做準備。我們的心，正被滿溢的絕望淹沒。</text>
+  <text id="boss_kether_overload2_E1_1">必須忍耐的心會引發幻痛，讓人產生像是有蟲子在爬行的感覺。</text>
+  <text id="boss_kether_overload2_E1_2">我們必須做到，因為已走過的路太遙遠了。但一旦崩潰，一切便如高塔般開始瓦解。</text>
+  <text id="boss_kether_overload2_E1_3">執著於規則，不容許有一絲悲傷。除此之外別無他法。你不也認同嗎？</text>
 
 
+  <text id="boss_kether_overload3_E1_0">米歇爾曾是年輕又膽小的職員。她因為害怕這個世界而選擇了告密。但要是我們在那時多給她點關心，她就不會因為害怕而逃跑了吧。</text>
+  <text id="boss_kether_overload3_E1_1">曾以為是希望的事物，都帶著絕望的面孔向我們逼近。</text>
+  <text id="boss_kether_overload3_E1_2">在這裡要怎麼才能變得更好呢？剩下的，恐怕只有變得更糟的事。</text>
 
-  <text id="boss_kether_overload5_E1_0">世界拋棄了我們！我們從未鬆開握住這世間的手，但最終被遺棄的，卻是我們。</text>
-  <text id="boss_kether_overload5_E1_1">我們把一切都想得太簡單了。直到虛度了漫長歲月之後，我才明白我們錯在哪裡。</text>
-  <text id="boss_kether_overload5_E1_2">短暫的掙扎，卻被拖得太過漫長。我只是不願見到你像我一樣，再一次陷入失望與憤怒……</text>
-  <text id="boss_kether_overload5_E1_3">若能從夢中醒來，你就能克服這份絕望。機會還在。請你，聽我一句勸。</text>
+  <text id="boss_kether_overload4_E1_0">只有我一人活了下來。我死命地苟延殘喘，因為總覺得只要想辦法活下來就行。真愚蠢。</text>
+  <text id="boss_kether_overload4_E1_1">我們的靈魂，或許從很久以前就已經死去。就像卡門如此惋惜的那些靈魂已死之人。</text>
+  <text id="boss_kether_overload4_E1_2">在這裡繼續下去也毫無意義。拜託，就到此為止接受吧。</text>
+  <text id="boss_kether_overload4_E1_3">你曾對喬凡尼說過能救回卡門，但好好想想：你真的是懷著能救活她的真心，將他引向永恆的沉睡嗎？</text>
 
 
-  <text id="boss_kether_overload1_E2_0">明天等待著你的，依然是後悔。這懲罰，對於渺小的我們來說，真是再相稱不過了。</text>
-  <text id="boss_kether_overload1_E2_1">從那之後，我們就不再試圖信任任何人。可到了需要的時候，還不是厚著臉皮去喚醒沉睡中的同事……</text>
-  <text id="boss_kether_overload1_E2_2">不要害怕沉淪，心甘情願地接受吧。讓我們一起浸入卡門之中。</text>
 
-  <text id="boss_kether_overload2_E2_0">別再抱有任何期待了。就算是為了那些毫無希望地死去的職員們也罷。</text>
-  <text id="boss_kether_overload2_E2_1">如果存在本身太悲傷的話，治癒這疾病的方法就只有一種：閉上雙眼，從此不再睜開。</text>
-  <text id="boss_kether_overload2_E2_2">我們緊緊握著她手中給予的溫暖，卻親手毀掉了一切。</text>
-  <text id="boss_kether_overload2_E2_3">你說說看，我們所做的這些，到底有什麼了不起的意義？</text>
+  <text id="boss_kether_overload5_E1_0">世界拋棄了我們！雖然那是我們不願放手的世界，但最終被抛棄的卻是我們。</text>
+  <text id="boss_kether_overload5_E1_1">我們把事情想得太簡單了。直到送走了虛擲的歲月之後，我才察覺我們的過錯。</text>
+  <text id="boss_kether_overload5_E1_2">短暫的掙扎被拖得太過漫長了。我只是不希望你像我一樣，再度陷入失望與憤怒……</text>
+  <text id="boss_kether_overload5_E1_3">如果能從夢中醒來，就能克服這份絕望。機會還有。請你，聽我一句勸。</text>
 
-  <text id="boss_kether_overload3_E2_0">照這樣下去，你這輩子都只會被罪惡感囚禁。每一天都會痛苦不堪，每一天都會詛咒自己。</text>
-  <text id="boss_kether_overload3_E2_1">卡門消失了，連一絲微笑都沒留下。就像草地上那場溫暖的午睡一樣，她再也不會回來了。</text>
-  <text id="boss_kether_overload3_E2_2">什麼都別抓住，放手吧。你連握緊的力氣都已經沒有了……</text>
-  <text id="boss_kether_overload3_E2_3">我想挽回那些錯失的一切，但它們已經飛得太遠、太遠了……</text>
-  <text id="boss_kether_overload3_E2_4">為什麼偏偏是我，被獨自遺棄在這個世界上，落到這種下場？</text>
 
-  <text id="boss_kether_overload4_E2_0">是啊，她時常仰望的那片天空中，所有的道路都通向絕望。</text>
-  <text id="boss_kether_overload4_E2_1">慾望盡是空虛，全是徒勞。你聽不見嗎？門正在關上。再也不會開啟。</text>
-  <text id="boss_kether_overload4_E2_2">我的生命就此結束也無所謂。無法戰勝的人，等待他的就只有烙印。</text>
-  <text id="boss_kether_overload4_E2_3">我的職責本是守護職員和同事們，但我卻連一個人都沒能守護好。</text>
+  <text id="boss_kether_overload1_E2_0">明天等著你的依然是後悔。對於渺小的我們來說，這真是再相稱不過的懲罰了。</text>
+  <text id="boss_kether_overload1_E2_1">自那之後，我們誰也不願相信。可到了需要的時候，還不是厚著臉皮去喚醒沉睡的同事……</text>
+  <text id="boss_kether_overload1_E2_2">別害怕沉沒，甘願接受吧。讓我們一起沉入卡門之中。</text>
 
-  <text id="boss_kether_overload5_E2_0">那天的風景、空氣、痛苦……就算想把它們抹去，它們還是會再次浮現。告訴我，到底該怎麼做才能擺脫它們？</text>
-  <text id="boss_kether_overload5_E2_1">我們真的連這樣都有存在的價值嗎？以所有的犧牲為代價？</text>
-  <text id="boss_kether_overload5_E2_2">讓我們靜靜地安睡吧……與經歷了漫長孤獨的卡門一起，沉入河中，隨波而去……</text>
+  <text id="boss_kether_overload2_E2_0">別再抱有任何期待之類的了。哪怕只是為了那些毫無希望地死去的職員們也罷。</text>
+  <text id="boss_kether_overload2_E2_1">如果存在本身太過悲傷的話，那治癒這場病的方法就只有一種：閉上眼睛，再也不睜開。</text>
+  <text id="boss_kether_overload2_E2_2">我們握著她的溫暖，卻毀掉了一切。</text>
+  <text id="boss_kether_overload2_E2_3">說說看吧，這些所作所為到底有多麼了不起的意義？</text>
+
+  <text id="boss_kether_overload3_E2_0">照這樣下去，你一輩子都只會被困在罪惡感裡活下去。每一天都會很痛苦，每一天都像被詛咒了一樣。</text>
+  <text id="boss_kether_overload3_E2_1">卡門消失了，就連笑容都沒留下。就像草地上那場溫暖的午睡，再也不會回來了。</text>
+  <text id="boss_kether_overload3_E2_2">什麼都別抓住，放手吧。你連握緊的力氣都沒有了……</text>
+  <text id="boss_kether_overload3_E2_3">就算想挽回我錯失的一切，它們也已經飛得太遠、太遠了……</text>
+  <text id="boss_kether_overload3_E2_4">為什麼要以這副模樣，把我獨自一人抛棄在這個世界上？</text>
+
+  <text id="boss_kether_overload4_E2_0">是啊，她不經意仰望的那片天空中，原來有著通往絕望的路啊。</text>
+  <text id="boss_kether_overload4_E2_1">慾望既空虛又短暫。聽不見嗎？門正在關上，再也不會打開了。</text>
+  <text id="boss_kether_overload4_E2_2">我的生命就此結束也無妨。等待著沒能撐過去之人的，就只有烙印而已。</text>
+  <text id="boss_kether_overload4_E2_3">守護職員和同事，明明是我的本分。可我卻連一個人都沒能好好守住。</text>
+
+  <text id="boss_kether_overload5_E2_0">就算再怎麼抹去，它們仍會再次浮現。那日的風景、空氣，還有痛苦……告訴我辦法，要怎麼做才能擺脫？</text>
+  <text id="boss_kether_overload5_E2_1">我們真的值得以這樣的方式存在嗎？踩著那些犧牲當作踏腳石嗎？</text>
+  <text id="boss_kether_overload5_E2_2">靜靜安睡吧……與想必孤獨了漫長歲月的卡門一起，沉入河中，隨波而去……</text>
 
 
   <text id="boss_kether_overload1_E3_0">到目前為止，你所走的路盡是荊棘。就像那不見盡頭的苦行之路。</text>
