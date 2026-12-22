@@ -18,7 +18,7 @@
   
   <!--Malkut-->
   <text id="boss_malkut_clear">逆卡巴拉熔毀等級達到6級+滿足今日能源配額</text>
-  <text id="boss_malkut_condition">偵測到工作命令系統異常</text>
+  <text id="boss_malkut_condition">偵測到工作命令系統出現異常</text>
 
   <text id="boss_malkut_reward_0">增加每日結束管理後所獲得的LOB點數</text>
   <text id="boss_malkut_reward_1">提升所有員工的基礎移動速度</text>
@@ -44,12 +44,12 @@
 
   <text id="boss_malkut_finish_0">啊，原來我一直都做不到啊……</text>
 
-  <text id="boss_malkut_story_finish">意志：能夠站立</text>
+  <text id="boss_malkut_story_finish">「意志：能夠站立」</text>
 
 
   <!--Yesod-->
   <text id="boss_yesod_clear">逆卡巴拉熔毀等級達到6級+滿足今日能源配額</text>
-  <text id="boss_yesod_condition">偵測到情報確認異常</text>
+  <text id="boss_yesod_condition">偵測到情報確認出現異常</text>
 
   <text id="boss_yesod_reward_0">工作時收集的異想體獨立PE-Box提高25%</text>
 
@@ -74,145 +74,145 @@
 
   <text id="boss_yesod_finish_0">不見眼前的人，原來是我啊……</text>
 
-  <text id="boss_yesod_story_finish">理性：能夠分辨</text>
+  <text id="boss_yesod_story_finish">「理性：能夠分辨」</text>
 
 
   <!--Netzach-->
-  <text id="boss_netzach_clear">逆卡巴拉熔毀等級達到6級+滿足今日能源配額指標</text>
-  <text id="boss_netzach_condition">偵測到員工的恢復進程出現異常</text>
+  <text id="boss_netzach_clear">逆卡巴拉熔毀等級達到6級+滿足今日能源配額</text>
+  <text id="boss_netzach_condition">偵測到職員恢復過程出現異常</text>
 
-  <text id="boss_netzach_reward_0">再生反應爐能恢復非休息室內所有職員的生命值與精神值（效率為50%）</text>
+  <text id="boss_netzach_reward_0">再生反應爐能為位於非休息室的職員提供恢復（效率為50%）</text>
 
   <text id="boss_netzach_default_0">在這裡，沒人是安全的。你覺得自己會是例外嗎？</text>
-  <text id="boss_netzach_default_1">就算延長那本不願迎來的死亡，到頭來又有什麼意義。</text>
+  <text id="boss_netzach_default_1">就算延長不想要的死亡，到頭來又會有什麼呢。</text>
 
-  <text id="boss_netzach_overload1_0">為什麼我今天又睜開眼睛，去做那些我不想做的事？</text>
-  <text id="boss_netzach_overload1_1">在某個瞬間，我在這個地方再次睜開了眼，又一次見到了那個我寧願永不相見的你……</text> 
+  <text id="boss_netzach_overload1_0">為什麼我今天也得睜開眼睛，去做那些我不想做的事？</text>
+  <text id="boss_netzach_overload1_1">在某個瞬間，我在這裡又睜開了眼，又一次見到了再也不想見到的你……</text> 
 
-  <text id="boss_netzach_overload2_0">我想相信的人，從來都不是你。</text>
-  <text id="boss_netzach_overload2_1">這個地方，永遠都不會安全。</text>
+  <text id="boss_netzach_overload2_0">我想相信的人，不是你。</text>
+  <text id="boss_netzach_overload2_1">其實，這個地方絕不可能安全。</text>
 
   <text id="boss_netzach_overload3_0">大家都放下罪惡感吧，反正同事們都已經沒救了。</text> 
-  <text id="boss_netzach_overload3_1">這個地方如此殘酷，我只希望最後能有個好一點的結局。</text>
+  <text id="boss_netzach_overload3_1">這裡總是那麼可怕，只希望到了最後一刻，至少能令人陶醉。</text>
 
-  <text id="boss_netzach_overload4_0">我從來沒希望過自己會站在這裡。</text>
-  <text id="boss_netzach_overload4_1">我曾希望有人能因我而活下去，但到頭來，這一切終究只是虛妄。</text>
+  <text id="boss_netzach_overload4_0">我從來沒希望過站在這裡，從來沒有。</text>
+  <text id="boss_netzach_overload4_1">結果因為我，就連某人能活下去的希望，也變得徒勞了啊。</text>
 
-  <text id="boss_netzach_overload5_0">別管我，這不是你最擅長的嗎？</text>
-  <text id="boss_netzach_overload5_1">我只想閉上雙眼，好好睡上一覺。</text>
+  <text id="boss_netzach_overload5_0">別管了。這不是你最擅長的嗎。</text>
+  <text id="boss_netzach_overload5_1">我想閉上眼睛，只想好好地睡上一覺。</text>
 
   <text id="boss_netzach_finish_0">即使呼吸已經停止，但生命再次呼喚我的話……</text>
 
-  <text id="boss_netzach_story_finish">延續生命的勇氣</text>
+  <text id="boss_netzach_story_finish">勇氣：繼續活著</text>
 
 
   <!--Hod-->
-  <text id="boss_hod_clear">逆卡巴拉熔毀等級達到6級+滿足今日能源配額指標</text>
+  <text id="boss_hod_clear">逆卡巴拉熔毀等級達到6級+滿足今日能源配額</text>
   <text id="boss_hod_condition">偵測到員工的能力值出現異常</text>
 
-  <text id="boss_hod_reward_0">新員工的初始美德等級皆為3級</text>
+  <text id="boss_hod_reward_0">新僱用員工的初始美德等級皆為3級</text>
 
-  <text id="boss_hod_default_0">我們一起來拍個新進職員培訓用的影片吧！</text>
-  <text id="boss_hod_default_1">請各位好好表現！很多職員會反覆觀看，甚至當作參考！</text>
-  <text id="boss_hod_default_2">各位職員請看這邊！保持微笑~</text>
+  <text id="boss_hod_default_0">我們一起來拍攝職員培訓用影片，好嗎？</text>
+  <text id="boss_hod_default_1">請好好表現！很多職員日後都會反覆觀看這段影片，當作參考！</text>
+  <text id="boss_hod_default_2">來，各位職員都笑著看這邊～</text>
 
-  <text id="boss_hod_overload1_0">我想在這裡，盡我所能地協助大家。</text>
-  <text id="boss_hod_overload1_1">我真希望，每個人都需要我的協助。</text>
+  <text id="boss_hod_overload1_0">我想盡我所能地協助大家。</text>
+  <text id="boss_hod_overload1_1">要是大家都需要我，那就好了。</text>
 
-  <text id="boss_hod_overload2_0">為什麼他們就是不明白我的好意呢？</text>
-  <text id="boss_hod_overload2_1">明明只有我在擔心他們的安危，為什麼他們反而討厭我？</text>
+  <text id="boss_hod_overload2_0">為什麼他們不明白我的好意？</text>
+  <text id="boss_hod_overload2_1">至少我還在擔心他們的安危，為什麼他們反倒討厭我？</text>
 
-  <text id="boss_hod_overload3_0">主管主管，您沒生氣吧？您別這樣，我可是個好Sephirah。</text>
-  <text id="boss_hod_overload3_1">我這麼努力，就是為了讓職員們能多活下來幾個，可卻沒人因此感謝我。</text>
+  <text id="boss_hod_overload3_0">主管，您沒生氣吧？您別這樣，我不是個好Sephirah嗎。</text>
+  <text id="boss_hod_overload3_1">我付出多少努力，就為了多讓幾名職員活下來，但卻沒人因此而感謝。</text>
 
-  <text id="boss_hod_overload4_0">職員們都很痛苦。你看，要是沒了我，這裡根本無法正常運轉。</text>
-  <text id="boss_hod_overload4_1">蒂芬妮在哪？她該接受諮詢了，為什麼還不來？</text>
+  <text id="boss_hod_overload4_0">職員們都在受苦。你看吧，要是沒了我，這根本無法正常運轉。</text>
+  <text id="boss_hod_overload4_1">蒂芬妮在哪裡？都到接受諮商的時間了，為什麼還沒來？</text>
 
-  <text id="boss_hod_overload5_0">請原諒我，主管。你要是做不到的話，那還不如忘掉這一切。</text>
-  <text id="boss_hod_overload5_1">要不是我，你們早就全滅了！所有人都是如此！</text>
+  <text id="boss_hod_overload5_0">請原諒我，主管。要是做不到的話，那就忘了吧。</text>
+  <text id="boss_hod_overload5_1">要不是我，你們早就全滅了！全都一樣！</text>
 
-  <text id="boss_hod_finish_0">也許，我從一開始，就不是個好人……</text>
+  <text id="boss_hod_finish_0">也許從一開始，我就不是個好人……</text>
 
 
-  <text id="boss_hod_story_finish">臻於至善的希望</text>
+  <text id="boss_hod_story_finish">希望：成為更好的自己</text>
 
 
   <!--Tiphereth-->
   <text id="boss_tipererth1_clear">逆卡巴拉熔毀等級達到10級</text>
-  <text id="boss_tipererth1_condition">偵測到大量的逆卡巴拉熔毀</text>
+  <text id="boss_tipererth1_condition">偵測到逆卡巴拉熔毀</text>
 
-  <text id="boss_tipererth1_reward_0">子彈數量提高30%，啟用蒼色傷害護盾</text>
+  <text id="boss_tipererth1_reward_0">子彈基礎數量增加30%，啟用蒼色傷害護盾</text>
 
-  <text id="boss_tipererth1_default_0">所有的收容單元，都在我的掌控之下。</text>
-  <text id="boss_tipererth1_default_1">這首由Tiphereth所作的挽歌，是獻給Tiphereth的。</text>
-  <text id="boss_tipererth1_default_2">願這段旋律與歌聲，能稍微撫慰我們的靈魂。</text>
+  <text id="boss_tipererth1_default_0">所有的收容單元都在我的掌控之下。</text>
+  <text id="boss_tipererth1_default_1">這首獻給Tiphereth的輓歌，由Tiphereth所作。</text>
+  <text id="boss_tipererth1_default_2">願這場演奏與歌聲，能撫慰我們的靈魂。</text>
 
-  <text id="boss_tipererth1_overload1_0">我們雖是兩人，但終究是同一人。能明白這其中的意義吧？</text>
-
-
-  <text id="boss_tipererth1_overload2_0">中央總部非常龐大，即便有兩具身體，也還是忙不過來。</text>
+  <text id="boss_tipererth1_overload1_0">我們雖是兩人，但也是同一人。你明白這層意思嗎？</text>
 
 
-  <text id="boss_tipererth1_overload3_0">又到了更換的時候了嗎？那去倉庫吧……</text>
+  <text id="boss_tipererth1_overload2_0">中央本部太大了，就算有兩具身體也忙不過來。</text>
 
 
-  <text id="boss_tipererth1_overload4_0">Tiphereth真的得到他想要的東西了嗎？還是說，Tiphereth……你從一開始，到底想要什麼？</text>
+  <text id="boss_tipererth1_overload3_0">又到更換的時候了嗎？那就去倉庫吧……</text>
 
 
-  <text id="boss_tipererth1_overload5_0">別用那種眼神盯著我，也別對著我寂寞地微笑。畢竟，是我拋棄了你。</text>
+  <text id="boss_tipererth1_overload4_0">Tiphereth得到他想要的東西了嗎？不，從一開始，你想要的究竟是什麼？</text>
 
 
-  <text id="boss_tipererth1_overload6_0">我真想聽著海浪聲，再次與你並肩漫步。</text>
+  <text id="boss_tipererth1_overload5_0">別用那種眼神盯著我，別看著我露出寂寞的笑容。我已經把你抛棄了。</text>
 
 
-  <text id="boss_tipererth1_overload7_0">如果連你的耳中也響起了這首挽歌……</text>
+  <text id="boss_tipererth1_overload6_0">我想聽著海浪聲，再和你一起走走。</text>
 
 
-  <text id="boss_tipererth1_overload8_0">等Tiphereth回來時，我要讓他看看，我已經成長得這麼堅強了……</text>
+  <text id="boss_tipererth1_overload7_0">如果連你的耳中也聽見的歌，就是輓歌的話……</text>
 
 
-  <text id="boss_tipererth1_overload9_0">你不說過，接下來只會有幸福的事發生嗎……</text>
+  <text id="boss_tipererth1_overload8_0">等Tiphereth回來，我要讓他看看，我成長了多少、又有多麼堅定地撐過來了……</text>
+
+
+  <text id="boss_tipererth1_overload9_0">你不是說過，接下來只會有幸福的事嗎……</text>
 
 
   <text id="boss_tipererth1_finish_0">這一切，都是值得的嗎？</text>
 
-  <text id="boss_tipererth1_story_finish">存在意義的期待</text>
+  <text id="boss_tipererth1_story_finish">期待：存在的意義</text>
 
 
   <!--chesed-->
-  <text id="boss_chesed_clear">逆卡巴拉熔毀等級達到8級+滿足今日能源配額指標</text>
+  <text id="boss_chesed_clear">逆卡巴拉熔毀等級達到8級+滿足今日能源配額</text>
   <text id="boss_chesed_condition">偵測到職員所受傷害出現異常</text>
 
-  <text id="boss_chesed_reward_0">職員在死亡或陷入恐慌前，有25%機率得到恢復（每名職員每日僅限1次）</text>
+  <text id="boss_chesed_reward_0">職員在死亡或陷入恐慌前，有25%的機率得到恢復（每名職員每日僅限1次機會）</text>
 
-  <text id="boss_chesed_default_0">今天真是格外善變啊~</text>
+  <text id="boss_chesed_default_0">今天真是格外善變呢～</text>
   <text id="boss_chesed_default_1">讓我的職員們安息吧。</text>
-  <text id="boss_chesed_default_2">感受這滿溢的痛苦吧……</text>
+  <text id="boss_chesed_default_2">感受這滿溢的痛苦……</text>
 
-  <text id="boss_chesed_overload1_0">下雨了。那是職員們的眼淚。這場雨，恐怕永遠都不會停了。</text>
-
-
-  <text id="boss_chesed_overload2_0">冷掉的咖啡就該倒掉，我們需要重新換上新一杯。</text>
+  <text id="boss_chesed_overload1_0">下雨了，這是職員們的淚水，永遠都不會停了吧。</text>
 
 
-  <text id="boss_chesed_overload3_0">我的身上，還有所謂的良心嗎？</text>
+  <text id="boss_chesed_overload2_0">冷掉的咖啡就該倒掉，我需要新的一杯。</text>
 
 
-  <text id="boss_chesed_overload4_0">主管，你可真讓人羨慕，竟能把羞恥忘得一乾二淨。</text>
+  <text id="boss_chesed_overload3_0">我還殘留著所謂的良心嗎？</text>
 
 
-  <text id="boss_chesed_overload5_0">等安潔拉到來時，我會服從她的安排，並犯下罪行……我甚至都找不到，能遮掩羞恥的無花果葉。</text>
+  <text id="boss_chesed_overload4_0">主管你真讓人羨慕，竟然能把羞恥忘得一乾二淨。</text>
 
 
-  <text id="boss_chesed_overload6_0">就算現在想要懺悔，也已為時已晚。</text>
+  <text id="boss_chesed_overload5_0">每當安潔拉到來，我便犯下罪孽、順從她的話語……卻連遮掩自己羞恥的無花果葉都找不到。</text>
 
 
-  <text id="boss_chesed_overload7_0">同事們都已先行離去，只剩我一人，在黑暗中等著黎明。</text>
-  <text id="boss_chesed_overload7_1">我再也不想再睜開眼睛，只想帶著這身罪孽，墜入地獄深處。</text>
+  <text id="boss_chesed_overload6_0">就算想要懺悔，也已然過去許多時日了。</text>
+
+
+  <text id="boss_chesed_overload7_0">我先送走了同事們，自己一人在黑暗中等待黎明。</text>
+  <text id="boss_chesed_overload7_1">我不想再睜開眼睛，只想就這樣帶著罪孽，墜入地獄。</text>
 
   <text id="boss_chesed_finish_0">終於啊……我的世界要崩碎了嗎？</text>
 
-  <text id="boss_chesed_story_finish">願意託付的信任</text>
+  <text id="boss_chesed_story_finish">他人：甘願信任並託付</text>
 
 
   <!--gebura-->
