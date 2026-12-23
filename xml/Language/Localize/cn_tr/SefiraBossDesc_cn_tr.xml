@@ -299,7 +299,7 @@
   <text id="boss_binah_overload2_3">就算逃出了這座監獄，你認為自己一人能做些什麼？</text>
   
   <text id="boss_binah_finish_0">是啊，能做到這種程度，或許值得我繼續觀察下去了。</text>
-  <text id="boss_binah_story_finish">眼：掙斷枷鎖、直面恐懼</text> 
+  <text id="boss_binah_story_finish">「眼：掙斷枷鎖、直面恐懼」</text> 
 
 
   <text id="boss_binah_battle_0">散開吧。</text>
@@ -366,7 +366,7 @@
   <text id="boss_chokhmah_finish_0">原來，您是可以往前邁進的啊……</text>
 
 
-  <text id="boss_chokhmah_story_finish">目：接納過去、創造未來</text>
+  <text id="boss_chokhmah_story_finish">「目：接納過去、創造未來」</text>
 
   <!--Kether Boss Session-->
   <text id="boss_kether_clear_0">證明</text>
@@ -404,7 +404,7 @@
 
 
 
-  <text id="boss_kether_overload5_E1_0">世界拋棄了我們！雖然那是我們不願放手的世界，但最終被抛棄的卻是我們。</text>
+  <text id="boss_kether_overload5_E1_0">世界拋棄了我們！雖然是我們不願放手的世界，但最終被抛棄的卻是我們。</text>
   <text id="boss_kether_overload5_E1_1">我們把事情想得太簡單了。直到送走了虛擲的歲月之後，我才察覺我們的過錯。</text>
   <text id="boss_kether_overload5_E1_2">短暫的掙扎被拖得太過漫長了。我只是不希望你像我一樣，再度陷入失望與憤怒……</text>
   <text id="boss_kether_overload5_E1_3">如果能從夢中醒來，就能克服這份絕望。機會還有。請你，聽我一句勸。</text>
@@ -435,55 +435,55 @@
   <text id="boss_kether_overload5_E2_2">靜靜安睡吧……與想必孤獨了漫長歲月的卡門一起，沉入河中，隨波而去……</text>
 
 
-  <text id="boss_kether_overload1_E3_0">到目前為止，你所走的路盡是荊棘。就像那不見盡頭的苦行之路。</text>
-  <text id="boss_kether_overload1_E3_1">於是，我顯露出不再依附於任何傷痛、後悔，甚至是瑣碎記憶的模樣。</text>
-  <text id="boss_kether_overload1_E3_2">人們每天流著困境的眼淚，望著那觸不可及的希望，繼續活下去。我們既然有力量，為什麼不樂意拯救他們？</text>
-  <text id="boss_kether_overload1_E3_3">就像遠古時代，如果沒有人建造方舟，人類早就滅絕了。如果沒有救世主，他們只會在永恆的苦惱中度過一生。</text>
+  <text id="boss_kether_overload1_E3_0">至今為止，你所走過的路是荊棘之路，是一段前路茫茫的苦行。</text>
+  <text id="boss_kether_overload1_E3_1">所以，我才如此顯現出不再依附於任何傷痛、後悔，甚至是瑣碎記憶的模樣。</text>
+  <text id="boss_kether_overload1_E3_2">人們每天都在困境中流下眼淚，望著那觸不可及的希望活下去。我們既然擁有力量，難道不該欣然伸出援手嗎？</text>
+  <text id="boss_kether_overload1_E3_3">就如很久以前，若無人造出方舟，人類便會滅絕；若無救世主，他們恐怕只會在永恆的苦惱中走完一生。</text>
 
-  <text id="boss_kether_overload2_E3_0">既然擁有這樣的權能，我們就應該行使它。</text>
-  <text id="boss_kether_overload2_E3_1">你知道我們為了到達這裡，付出了多少犧牲嗎？而你現在竟然想讓這一切回歸虛無？加入我吧！</text>
-  <text id="boss_kether_overload2_E3_2">我們都是罪人。雙眼被污物蒙蔽，從未真正看清過事物。而現在，該由我來洗淨這雙眼。</text>
+  <text id="boss_kether_overload2_E3_0">既然擁有權能，理當付諸施行。</text>
+  <text id="boss_kether_overload2_E3_1">你可清楚，我們為了走到這裡而付出了多少犧牲？而你竟然想把它當作沒發生過？所以，和我一起吧。</text>
+  <text id="boss_kether_overload2_E3_2">我們皆為罪人，因雙眼昏花而看不清任何事物。現在，該由我來洗淨那雙眼睛。</text>
 
-  <text id="boss_kether_overload3_E3_0">世人因為愚昧，看不見上方的世界。然而無知者無罪，不信仰才是真正的罪過。</text>
-  <text id="boss_kether_overload3_E3_1">為了生存，人們不得不捨棄無數慾望與自由。但你以為它們就這樣永遠消失了嗎？不，就像現在這樣，它們只是蟄伏著，等待時機。</text>
-  <text id="boss_kether_overload3_E3_2">被人類捨棄的慾望，正沉在深淵中，四處飄蕩。如果放任不管，人類將永遠與自己疏離，不得自由。</text>
-  <text id="boss_kether_overload3_E3_3">他們其實渴望著純粹的慾望。就讓我們用禁果，斟滿他們的杯盞吧。</text>
+  <text id="boss_kether_overload3_E3_0">人們因為無知而看不見上方的世界裡所發生的事。無知不是罪，無法相信才是罪。</text>
+  <text id="boss_kether_overload3_E3_1">為了生存，人們不得不放棄無數慾望與自由。但你以為它們就會永遠消失嗎？不，只不過是像現在這樣，在等待時機、潛藏著。</text>
+  <text id="boss_kether_overload3_E3_2">人類所放棄的慾望，正深深沉沒於河水之中漂流。如果放任不管，他們將永遠與自己疏離，不得自由。</text>
+  <text id="boss_kether_overload3_E3_3">他們其實渴望著純粹的慾望。讓我們用禁果來填滿他們的杯吧。</text>
 
-  <text id="boss_kether_overload4_E3_0">人若要真正成為「人」，自由就是不可或缺的。</text>
-  <text id="boss_kether_overload4_E3_1">天將傾覆，人將聖化。他們會豁然蛻變，追尋那應許的榮光。</text>
-  <text id="boss_kether_overload4_E3_2">你也不敢確定前方有什麼，對吧？你所期盼的未來也許永遠不會到來，但我能將它展現給你。</text>
-  <text id="boss_kether_overload4_E3_3">超越恐懼，便能獲得真正的自由。連她一直想治癒的疾病，也將一同治癒。</text>
+  <text id="boss_kether_overload4_E3_0">人若要成為真正像人的存在，就需要自由。</text>
+  <text id="boss_kether_overload4_E3_1">天將傾覆，人將聖化。眾人會驟然轉變，去追向那應許的榮耀。</text>
+  <text id="boss_kether_overload4_E3_2">你其實對前方有何物也沒有把握吧？你所期盼的未來或許永遠不會到來，相對地，我能將其展現出來。</text>
+  <text id="boss_kether_overload4_E3_3">超然於恐懼，就能獲得真正的自由。連她一直想治癒的疾病，也將一同治癒。</text>
 
-  <text id="boss_kether_overload5_E3_0">你難道聽不見那聖潔的號角聲嗎……</text>
-  <text id="boss_kether_overload5_E3_1">多麼可悲！難道你只想眼睜睜看著世人背負罪孽的包袱，窒息而亡嗎？</text>
-  <text id="boss_kether_overload5_E3_2">就在此時此刻，仍有無數生命在痛苦中吶喊。而你又為什麼不想聽見他們的聲音？</text>
-  <text id="boss_kether_overload5_E3_3">只要咬下這甜美的禁果，眾生就能得到解放！</text>
+  <text id="boss_kether_overload5_E3_0">你聽不見那號角聲啊……</text>
+  <text id="boss_kether_overload5_E3_1">真令人惋惜！你是希望世人被皮囊包裹著、窒息而亡嗎！</text>
+  <text id="boss_kether_overload5_E3_2">就在此刻，仍有許多人在痛苦中吶喊。為何你聽不見他們的聲音？</text>
+  <text id="boss_kether_overload5_E3_3">只要咬下如此甘甜的禁果一口，大家就能獲得解放！</text>
 
 
   <!--시작-->
-  <text id="boss_kether_default_E4_0">來吧，我們就像往常一樣開始工作吧。</text>
+  <text id="boss_kether_default_E4_0">來吧，就像往常一樣開始工作吧。</text>
 
   <!--반전-->
-  <text id="boss_kether_default_E4_1">可能會有點暈眩。但這是值得的，所以請暫時忍耐一下。</text>
-  <text id="boss_kether_default_E4_2">我希望今天沒有人受苦，也沒有人死去。</text>
-  <text id="boss_kether_default_E4_3">很抱歉讓你一直管理到最後。但真的所剩不多了。</text>
-  <text id="boss_kether_default_E4_4">有過許多無法承受的事。不斷忍耐無數試煉，不知不覺間便走到了今天。</text>
-  <text id="boss_kether_default_E4_5">能夠走到這裡的你，一定能做到的。讓我們平靜地迎接今天吧。</text>
+  <text id="boss_kether_default_E4_1">可能會有點暈眩，但都是值得的，請稍微忍耐一下。</text>
+  <text id="boss_kether_default_E4_2">至少今天沒人受苦，也沒人死去。</text>
+  <text id="boss_kether_default_E4_3">抱歉，到最後都還得讓你繼續這樣管理，但真的沒剩多少了。</text>
+  <text id="boss_kether_default_E4_4">曾有過許多事讓你難以承受。但你把無數的試煉一遍遍吞下，不知不覺就來到了今天。</text>
+  <text id="boss_kether_default_E4_5">如果是走到這一刻的你，一定能克服的。請平靜地迎接今天吧。</text>
 
   <!--상승-->
-  <text id="boss_kether_default_E4_6">撥開迷霧，重見光明。對我們來說，這是多麼久違的事啊。</text>
-  <text id="boss_kether_default_E4_7">在漫長到看不見盡頭的歲月裡，我們一直被埋藏於此地。</text>
+  <text id="boss_kether_default_E4_6">我們有多久沒有撥開迷霧，重見光明了啊。</text>
+  <text id="boss_kether_default_E4_7">在漫長得看不見盡頭的歲月裡，我們一直被埋藏於此地。</text>
 
 
   <!--지상-->
-  <text id="boss_kether_default_E4_8">真是久違了啊。外界的風景幾乎沒什麼變化。依然是那熟悉、灰暗，如同墳墓般的風景。</text>
-  <text id="boss_kether_default_E4_9">讓我們試著溫柔地擁抱此地吧。為了讓所有人都能像天上的星星一樣閃耀。</text>
-  <text id="boss_kether_default_E4_10">我們會讓人們能像人一樣活著。而在那之後，我們能做的，就只有靜靜地看著了。</text>
+  <text id="boss_kether_default_E4_8">真是好久沒出來了。比想像中沒改變多少，依舊是那副如燦爛的、灰色墳墓般的風景。</text>
+  <text id="boss_kether_default_E4_9">就試著溫柔地擁抱此地吧。好讓所有人都能像天空的群星一樣閃耀。</text>
+  <text id="boss_kether_default_E4_10">讓人能夠像人一樣活著。在那之後，我們就只是靜靜地看著。</text>
 
   <!--기둥-->
-  <text id="boss_kether_default_E4_11">你這50天來收集的所有能源，都是為了這一刻，為了照亮世界的這一刻。</text>
-  <text id="boss_kether_default_E4_12">讓我們把這些在永恆的時間中所尋的答案，傳遞給所有人吧。</text>
-  <text id="boss_kether_default_E4_13">現在，該是我們退場的時候了。就算你和我化為光芒消散，也不會被遺忘。</text>
+  <text id="boss_kether_default_E4_11">這50天來收集的所有能源，全是為了這一刻——這即將照亮世界的一刻。</text>
+  <text id="boss_kether_default_E4_12">讓我們把在永劫的時光中苦苦尋覓的答案，傳達給所有人吧。</text>
+  <text id="boss_kether_default_E4_13">該從舞臺上退場了。就算你我化為光芒消散，我們也不會被遺忘。</text>
 
-  <text id="boss_kether_story_finish">我，思</text>
+  <text id="boss_kether_story_finish">「我，思」</text>
 </localize>
